@@ -1,4 +1,4 @@
-![Modelo Conceptual](https://drive.google.com/file/d/1OieQJhpVr5gcWd-Tw7l7clRTiW65866C/view?usp=sharing)
+![](https://drive.google.com/file/d/1OieQJhpVr5gcWd-Tw7l7clRTiW65866C/view?usp=sharing)
 
 ## Interfaz de Usuario
 
