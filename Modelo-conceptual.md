@@ -14,3 +14,12 @@
 | **Pedido**           | ID de pedido, Fecha y hora, Estado del pedido (pendiente, confirmado, entregado), ID del grupo, ID del usuario que realizó el pedido                | Registro de una solicitud de productos realizada por un integrante del grupo.                             |
 | **Producto**         | ID de producto, Nombre del producto, Precio                                                                                                         | Cualquier bien disponible para ser pedido, como cervezas o "mecatos".                                     |
 | **Detalle de Pedido**| ID de detalle, ID de pedido, ID de producto, Cantidad, Subtotal (Cantidad * Precio)                                                                 | Relación entre un pedido específico y los productos solicitados en ese pedido.                            |
+
+## Funcionalidades Principales
+
+| Funcionalidad          | Descripción                                                                                                                                       |
+|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Gestión de Usuarios** | Registro y autenticación de usuarios. Creación y administración de grupos. Gestión de roles dentro de la aplicación (administrador, miembro).     |
+| **Gestión de Pedidos**  | Creación de pedidos, validación y confirmación, notificaciones en tiempo real, y seguimiento del estado de cada pedido.                           |
+| **Historial y Reportes**| Mantenimiento de un historial de pedidos y productos. Generación de reportes para facilitar el proceso de pago al final de la sesión.             |
+| **Cálculo de Pagos**    | Cálculo del total acumulado de cada integrante del grupo y desglose de responsabilidades de pago al final de la sesión.                          |
