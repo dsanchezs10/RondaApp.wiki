@@ -1,5 +1,6 @@
 ## Mapa conceptual
-![diagrama](https://drive.google.com/file/d/1OieQJhpVr5gcWd-Tw7l7clRTiW65866C/view?usp=sharing)
+![Diagrama](https://drive.google.com/uc?export=view&id=1OieQJhpVr5gcWd-Tw7l7clRTiW65866C)
+
 ## Interfaz de Usuario
 
 | Tipo de Usuario    | Descripción                                                                                                                                           |
