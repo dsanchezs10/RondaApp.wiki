@@ -1,4 +1,4 @@
-![Modelo Conceptual](@startuml skinparam classAttributeIconSize 0  ' Definición de entidades class Usuario {   +ID_Usuario: int   +Nombre: string   +Email: string   +Contraseña: string   +Rol: string }  class Grupo {   +ID_Grupo: int   +Nombre_Grupo: string   +Código_Invitación: string   +ID_Creador: int }  class Pedido {   +ID_Pedido: int   +Fecha_Hora: datetime   +Estado: string   +ID_Grupo: int   +ID_Usuario: int }  class Producto {   +ID_Producto: int   +Nombre_Producto: string   +Precio: float }  class DetallePedido {   +ID_Detalle: int   +ID_Pedido: int   +ID_Producto: int   +Cantidad: int   +Subtotal: float }  ' Definición de relaciones Usuario "1" -- "0..*" Grupo : Crea Grupo "1" -- "0..*" Pedido : Tiene Usuario "1" -- "0..*" Pedido : Realiza Pedido "1" -- "0..*" DetallePedido : Contiene Producto "1" -- "0..*" DetallePedido : Es parte de  @enduml)
+![Modelo Conceptual](https://drive.google.com/file/d/1OieQJhpVr5gcWd-Tw7l7clRTiW65866C/view?usp=sharing)
 
 ## Interfaz de Usuario
 
