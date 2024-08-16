@@ -1,3 +1,10 @@
+## Interfaz de Usuario
+
+| Tipo de Usuario    | Descripción                                                                                                                                           |
+|--------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Clientes**       | Interfaz para ver los grupos, unirse a ellos, realizar pedidos, y visualizar el historial de pedidos y su estado.                                      |
+| **Administrador**  | Panel de control para gestionar pedidos, validar entregas, acceder a reportes, y recibir notificaciones en tiempo real sobre nuevos pedidos.           |
+
 ## Entidades Principales
 
 | Entidad              | Atributos                                                                                                                                           | Descripción                                                                                              |
