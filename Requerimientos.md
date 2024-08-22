@@ -1,6 +1,6 @@
 **Requerimientos Funcionales**
 ###  Registro
-* Tendero: Registro único con información básica (nombre, negocio, ubicación, correo electrónico, contraseña). Opción de registrar múltiples establecimientos.
+* Tendero: Registro único con información básica (nombre, negocio, ubicación, correo electrónico, contraseña). 
 * Cliente: Registro simple solo se registra atravez del codigo compartido por el tendero
 
 ### Creación y gestión de grupos:
