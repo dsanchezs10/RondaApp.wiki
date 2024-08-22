@@ -24,3 +24,10 @@
 Lista completa de productos con sus respectivos precios.
 Nombre del miembro que realizó el pedido.
 Estado del pedido (pendiente, en preparación, entregado, cancelado))
+
+### Cálculo del Valor Total:
+* La app calcula tanto el total individual de cada integrante como el valor total acumulado del grupo.
+
+### Control de Rondas:
+La aplicación identifica cuántas rondas de pedidos ha solicitado cada integrante del grupo.
+
