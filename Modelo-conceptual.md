@@ -8,21 +8,14 @@
 | **Clientes**       | Interfaz para ver los grupos, unirse a ellos, realizar pedidos, y visualizar el historial de pedidos y su estado.                                      |
 | **Administrador**  | Panel de control para gestionar pedidos, validar entregas, acceder a reportes, y recibir notificaciones en tiempo real sobre nuevos pedidos.           |
 
-## Entidades Principales
-
-| Entidad              | Atributos                                                                                                                                           | Descripción                                                                                              |
-|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Usuario**          | ID de usuario,  Email, Contraseña, Rol (administrador, integrante de grupo)                                                     | Representa a cualquier persona que utiliza la aplicación, ya sea Sebastián (administrador) o un cliente. |
-| **Grupo**            | ID de grupo, Nombre del grupo, Código de invitación, ID del creador                                                                                 | Agrupación de usuarios que se organizan para gestionar sus pedidos de manera conjunta.                    |
-| **Pedido**           | ID de pedido, Fecha y hora, Estado del pedido (pendiente, confirmado, entregado), ID del grupo, ID del usuario que realizó el pedido                | Registro de una solicitud de productos realizada por un integrante del grupo.                             |
-| **Producto**         | ID de producto, Nombre del producto, Precio                                                                                                         | Cualquier bien disponible para ser pedido, como cervezas o "mecatos".                                     |
-| **Detalle de Pedido**| ID de detalle, ID de pedido, ID de producto, Cantidad, Subtotal (Cantidad * Precio)                                                                 | Relación entre un pedido específico y los productos solicitados en ese pedido.                            |
-
-## Funcionalidades Principales
-
-| Funcionalidad          | Descripción                                                                                                                                       |
-|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Gestión de Usuarios** | Registro y autenticación de usuarios. Creación y administración de grupos. Gestión de roles dentro de la aplicación (administrador, miembro).     |
-| **Gestión de Pedidos**  | Creación de pedidos, validación y confirmación, notificaciones en tiempo real, y seguimiento del estado de cada pedido.                           |
-| **Historial y Reportes**| Mantenimiento de un historial de pedidos y productos. Generación de reportes para facilitar el proceso de pago al final de la sesión.             |
-| **Cálculo de Pagos**    | Cálculo del total acumulado de cada integrante del grupo y desglose de responsabilidades de pago al final de la sesión.                          |
+| **Funcionalidad**           | **Descripción**                                                                                       | **Rol Asociado**    |
+|-----------------------------|-------------------------------------------------------------------------------------------------------|---------------------|
+| **Registro y Autenticación**| Permite a los tenderos y clientes crear cuentas, iniciar sesión y recuperar contraseñas.              | Tendero, Cliente    |
+| **Gestión de Grupos**       | Permite a los tenderos crear, editar, eliminar grupos y gestionar los miembros de cada grupo.         | Tendero             |
+| **Unirse a un Grupo**       | Permite a los clientes unirse a un grupo existente usando un código de invitación.                     | Cliente             |
+| **Gestión de Productos**    | Permite a los tenderos añadir, editar y eliminar productos del menú, y buscar y filtrar productos.    | Tendero             |
+| **Realización de Pedidos**  | Permite a los clientes seleccionar productos y enviar pedidos, y a los tenderos recibir y gestionar pedidos. | Cliente, Tendero    |
+| **Notificaciones**          | Envía notificaciones en tiempo real sobre nuevos pedidos y cambios de estado a los tenderos y clientes. | Tendero, Cliente    |
+| **Historial de Pedidos**    | Permite ver el historial detallado de pedidos realizados por el grupo, incluyendo detalles y estados. | Tendero, Cliente    |
+| **Cálculo del Valor Total** | Calcula el total individual y el total acumulado del grupo, y genera facturas detalladas.              | Cliente, Tendero    |
+| **Control de Rondas**       | Rastrear cuántas rondas de pedidos ha solicitado cada miembro del grupo para una distribución equitativa. | Tendero, Cliente    |
