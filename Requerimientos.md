@@ -5,9 +5,8 @@
 
 ### Creación y gestión de grupos:
 * El tendero puede crear grupos, asignarles un nombre único y generar un código de invitación.
-* Los clientes pueden unirse a un grupo utilizando el código de invitación.
-Posibilidad de eliminar o modificar grupos
+* Los clientes pueden unirse a un grupo utilizando el código de invitación .
 
 ### Gestión de productos:
 * El tendero puede agregar, editar y eliminar productos de su menú, incluyendo nombre, descripción, precio
-* Categorización de productos para facilitar la búsqueda.
+* Filtro para facilitar la busqueda productos .
