@@ -18,3 +18,9 @@
 ### Notificaciones:
 * Notificaciones en tiempo real al tendero cuando se realiza un nuevo pedido.
 * Notificaciones al cliente cuando su pedido esté listo.
+
+### Historial de Pedidos del Grupo
+* Permitir al tendero y a los miembros del grupo visualizar un historial detallado de todos los pedidos realizados por el grupo (Fecha y hora de cada pedido.
+Lista completa de productos con sus respectivos precios.
+Nombre del miembro que realizó el pedido.
+Estado del pedido (pendiente, en preparación, entregado, cancelado))
