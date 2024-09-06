@@ -6,7 +6,32 @@
 | Código | Descripción | Usuario | Funcional | Rol | Detalles y Pasos |
 |--------|-------------|---------|-----------|-----|------------------|
 | RF-001 | Registro único con información básica (nombre, negocio, ubicación, correo electrónico, contraseña) | Tendero | Registro | @dianassanchez | 1. Formulario de registro para tendero con campos: nombre, negocio, ubicación, correo, contraseña. <br> 2. Validaciones para correo único y contraseña segura. <br> 3. Confirmación por correo. |
-| RF-002 | Registro simple solo se registra a través del código compartido por el tendero | Cliente | Registro | @dianassanchez | 1. Campo para ingresar código de invitación. <br> 2. Validación del código y registro con nombre, |
+## Requerimiento Funcional RF-002
+
+| **Código** | **Descripción** | **Usuario** | **Funcional** | **Rol** |
+|------------|-----------------|-------------|---------------|---------|
+| RF-002     | Registro simple solo se registra a través del código compartido por el tendero | Cliente | Registro | @dianassanchez |
+
+### Requisitos:
+
+- **Campo para Ingreso del Código de Invitación:**
+  - **Descripción:** Debe haber un campo en la interfaz de registro para ingresar el código de invitación proporcionado por el tendero.
+  - **Validación:** La aplicación debe verificar que el código de invitación ingresado sea válido y esté activo.
+
+- **Campo para Nombre:**
+  - **Descripción:** Debe haber un campo para ingresar el nombre completo del cliente.
+  - **Validación:** El campo del nombre debe ser obligatorio y no puede estar vacío.
+
+- **Proceso de Registro:**
+  - **Ingreso del Código de Invitación:** El cliente ingresa el código de invitación en el campo designado en la aplicación.
+  - **Ingreso del Nombre:** El cliente proporciona su nombre completo en el campo correspondiente.
+  - **Validación del Código:** La aplicación valida el código de invitación. Si es válido, se completa el registro automáticamente.
+  - **Confirmación de Registro:** No se requiere una confirmación adicional por correo electrónico; el registro se completa en el momento en que el código es validado correctamente.
+
+- **Interfaz de Usuario:**
+  - **Formulario de Registro Simple:** El formulario debe ser claro y sencillo, con instrucciones sobre cómo ingresar el código de invitación y el nombre.
+  - **Mensajes de Error:** Mostrar mensajes de error claros si el código de invitación es inválido o el campo del nombre está vacío.
+
 | RF-003 | El tendero puede crear grupos, asignarles un nombre único y generar un código de invitación | Tendero | Creación y gestión de grupos | @dianassanchez | 1. Formulario para crear grupo con nombre único. <br> 2. Generación automática de código de invitación. <br> 3. Opción para visualizar, copiar y regenerar código. |
 | RF-004 | Los clientes pueden unirse a un grupo utilizando el código de invitación | Cliente | Creación y gestión de grupos | @dianassanchez | 1. Campo para ingresar código de invitación. <br> 2. Validación del código y unión al grupo. <br> 3. Mensaje de error si el código es incorrecto. |
 | RF-005 | El tendero puede agregar, editar y eliminar productos de su menú | Tendero | Gestión de productos | @dianassanchez | 1. Formularios para agregar, editar y eliminar productos. <br> 2. Validación de datos y confirmación de eliminación. |
