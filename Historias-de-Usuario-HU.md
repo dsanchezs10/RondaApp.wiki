@@ -28,27 +28,29 @@
 | RF-002     | Registro simple solo se registra a través del código compartido por el tendero | Cliente | Registro | @dianassanchez |
 
 ### Como cliente,
-Quiero registrarme en la aplicación ingresando un código de invitación proporcionado por el tendero y mi nombre,
-Para unirme al grupo del tendero y comenzar a realizar pedidos.
+Quiero registrarme en la aplicación escaneando un código de invitación proporcionado por el tendero y luego ingresando mi nombre, Para unirme al grupo del tendero y comenzar a realizar pedidos.
 
 ### Detalles:
 
-- **Formulario de Registro:**
-  - **Campo para Código de Invitación:** Debe haber un campo para ingresar el código de invitación proporcionado por el tendero.
-  - **Campo para Nombre:** Debe haber un campo para ingresar mi nombre completo.
+- **Opción de Escanear Código de Invitación:**
+  - **Descripción: La aplicación debe permitir abrir la cámara del dispositivo para escanear el código de invitación.
+  - **Validación: La aplicación debe validar el código escaneado y verificar que sea válido y esté activo.
+- **Campo para Nombre:**
+
+- **Descripción: Después de escanear el código, debe haber un campo para ingresar mi nombre completo.
+-**Validación: El campo del nombre debe ser obligatorio y no puede estar vacío
 
 - **Proceso de Registro:**
-  - **Ingreso del Código de Invitación:** Abro la aplicación y entro el código de invitación en el campo designado.
-  - **Ingreso del Nombre:** Ingreso mi nombre completo en el campo correspondiente.
-  - **Validación del Código:** La aplicación verifica que el código de invitación sea válido.
-  - **Confirmación de Registro:** Si el código es válido, mi registro se completa automáticamente.
-
-- **Validaciones:**
-  - **Código de Invitación:** La aplicación debe validar el código y mostrar un mensaje de error si el código es inválido o ha expirado.
-  - **Nombre:** Verificar que el campo del nombre no esté vacío.
+  - **Descarga y Apertura de la Aplicación: Abro la aplicación en mi dispositivo.
+- **Escaneo del Código de Invitación: Utilizo la opción de escaneo para capturar el código proporcionado por el tendero.
+- **Ingreso del Nombre: Ingreso mi nombre completo en el campo correspondiente.
+- **Validación del Código: La aplicación verifica el código de invitación. Si el código es válido, el registro se completa automáticamente.
+- **Confirmación de Registro: El registro se completa sin necesidad de confirmación adicional por correo electrónico.
 
 - **Interfaz de Usuario:**
-  - **Formulario Intuitivo:** El formulario debe ser sencillo y fácil de usar, con instrucciones claras sobre el ingreso del código de invitación y del nombre.
+
+- **Formulario de Registro Simple: La interfaz debe ser intuitiva, con opciones claras para escanear el código y para ingresar el nombre.
+- **Mensajes de Error: Debe mostrar mensajes claros si el código de invitación es inválido, si el campo del nombre está vacío, o si hay algún problema con el escaneo del código.
 
 ---
 
