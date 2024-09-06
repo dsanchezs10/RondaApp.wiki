@@ -277,9 +277,34 @@
   - **Mostrar la fecha y hora** del pedido.
   - **Incluir una lista completa** de productos con sus precios.
   - **Mostrar el nombre del miembro** que realizó el pedido.
-  - **Indicar el estado actual** del pedido (e.g., Pendiente, Enviado, Entregado).
+  - **Indicar el estado actual** del pedido (Pendiente, Enviado, Entregado).
 
 - **Interfaz:**
   - **Mostrar el historial de pedidos** en una vista clara y organizada.
   - **Incluir filtros** para buscar por fecha, estado, o nombre del miembro.
   - **Permitir la búsqueda** por palabra clave en la descripción del producto.
+
+##Historia de Usuario RF-012
+
+Título: Control de Rondas de Pedidos por Integrante del Grupo
+
+Como tendero o miembro del grupo,
+Quiero poder ver cuántas rondas de pedidos ha solicitado cada integrante del grupo,
+Para que pueda hacer un seguimiento del número de pedidos realizados y gestionar de manera efectiva la distribución y el control de las solicitudes de pedidos.
+
+Criterios de Aceptación:
+
+Registro de Rondas:
+
+La aplicación debe registrar cada ronda de pedidos realizada por los miembros del grupo de forma precisa.
+Visualización de Rondas:
+
+El tendero debe tener acceso a una vista consolidada del número de rondas de pedidos realizadas por cada miembro del grupo.
+Los miembros del grupo deben poder ver el historial de sus propias rondas de pedidos.
+Detalles y Filtros:
+
+La información debe incluir detalles como la fecha del pedido y la cantidad de productos solicitados.
+Debe haber opciones para filtrar y buscar rondas de pedidos por miembro, fecha y estado.
+Notificaciones:
+
+Se deben enviar notificaciones relevantes sobre el historial de rondas de pedidos a los usuarios cuando se produzcan cambios importantes
