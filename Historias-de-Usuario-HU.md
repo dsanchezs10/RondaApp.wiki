@@ -24,25 +24,33 @@
 ---
 
 ## Historia de Usuario RF-002
-**Código:** RF-002  
-**Descripción:** Registro simple solo se registra a través del código compartido por el tendero  
-**Usuario:** Cliente  
-**Funcional:** Registro  
-**Rol:** @dianassanchez  
 
-**Como** cliente,  
-**Quiero** registrarme en la aplicación usando un código de invitación proporcionado por el tendero,  
-**Para** unirme al grupo del tendero y realizar pedidos.  
+| **Código** | **Descripción** | **Usuario** | **Funcional** | **Rol** |
+|------------|-----------------|-------------|---------------|---------|
+| RF-002     | Registro simple solo se registra a través del código compartido por el tendero | Cliente | Registro | @dianassanchez |
 
-**Detalles:**
-- **Formulario de Registro con Código:**
-  - Ingreso del código de invitación proporcionado por el tendero.
-  - Campos obligatorios: Nombre, Correo Electrónico, Contraseña.
+### Como cliente,
+Quiero registrarme en la aplicación ingresando un código de invitación proporcionado por el tendero y mi nombre,
+Para unirme al grupo del tendero y comenzar a realizar pedidos.
+
+### Detalles:
+
+- **Formulario de Registro:**
+  - **Campo para Código de Invitación:** Debe haber un campo para ingresar el código de invitación proporcionado por el tendero.
+  - **Campo para Nombre:** Debe haber un campo para ingresar mi nombre completo.
+
 - **Proceso de Registro:**
-  - El cliente ingresa el código de invitación en el formulario de registro.
-  - La aplicación verifica la validez del código.
-  - Se envía un correo electrónico de verificación al cliente para confirmar su cuenta.
-  - El cliente debe confirmar su cuenta a través del enlace enviado por correo.
+  - **Ingreso del Código de Invitación:** Abro la aplicación y entro el código de invitación en el campo designado.
+  - **Ingreso del Nombre:** Ingreso mi nombre completo en el campo correspondiente.
+  - **Validación del Código:** La aplicación verifica que el código de invitación sea válido.
+  - **Confirmación de Registro:** Si el código es válido, mi registro se completa automáticamente.
+
+- **Validaciones:**
+  - **Código de Invitación:** La aplicación debe validar el código y mostrar un mensaje de error si el código es inválido o ha expirado.
+  - **Nombre:** Verificar que el campo del nombre no esté vacío.
+
+- **Interfaz de Usuario:**
+  - **Formulario Intuitivo:** El formulario debe ser sencillo y fácil de usar, con instrucciones claras sobre el ingreso del código de invitación y del nombre.
 
 ---
 
