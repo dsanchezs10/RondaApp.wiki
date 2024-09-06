@@ -259,3 +259,52 @@
 - **Filtros y Búsqueda:**
   - Implementar filtros para buscar por fecha, estado, o nombre del miembro.
   - Incluir una opción de búsqueda por palabra clave en la descripción del producto.
+
+
+##Requerimiento Funcional RF-012
+
+Código: RF-013
+Descripción: La aplicación debe identificar y mostrar cuántas rondas de pedidos ha solicitado cada integrante del grupo.
+Usuario: Tendero, Cliente
+Funcional: Control de Rondas
+Rol: @dianassanchez
+
+Requisitos:
+
+Registro de Rondas de Pedidos:
+
+Descripción: La aplicación debe registrar cada ronda de pedidos realizada por cada miembro del grupo.
+Validación: Cada ronda de pedidos debe estar correctamente asociada al miembro del grupo que la realizó.
+Visualización de Rondas:
+
+Descripción: La aplicación debe proporcionar una interfaz para que tanto el tendero como los miembros del grupo puedan visualizar el número de rondas de pedidos realizadas por cada integrante.
+Interfaz:
+Para el Tendero: Un panel de control accesible desde el perfil del tendero o un módulo de gestión, mostrando un resumen del número de rondas realizadas por cada miembro del grupo.
+Para los Miembros del Grupo: Una sección dentro de la interfaz de usuario donde cada miembro pueda ver el historial de sus propias rondas de pedidos.
+Detalles de Rondas:
+
+Descripción: Mostrar detalles relevantes para cada ronda de pedidos, incluyendo la fecha del pedido y la cantidad de productos solicitados.
+Validación: Los detalles deben ser precisos y actualizados en tiempo real.
+Filtros y Búsqueda:
+
+Descripción: Implementar filtros y opciones de búsqueda para facilitar la consulta del historial de rondas de pedidos.
+Filtros Disponibles:
+Por miembro del grupo.
+Por fecha de pedido.
+Por estado del pedido.
+Validación: Asegurarse de que los filtros y la búsqueda proporcionen resultados precisos sin necesidad de recargar la página.
+Notificaciones:
+
+Descripción: Enviar notificaciones al tendero y a los miembros del grupo si hay cambios importantes en el historial de pedidos o si se alcanza un límite de rondas de pedidos.
+Interfaz: Las notificaciones deben ser visibles en la aplicación y contener toda la información relevante sobre las rondas de pedidos.
+Validación: Las notificaciones deben ser claras, oportunas y reflejar la información actualizada sobre las rondas de pedidos.
+Interfaz de Usuario:
+
+Para el Tendero:
+
+Panel de Control: Una vista consolidada del historial de pedidos de todos los miembros del grupo, mostrando el número de rondas realizadas por cada uno.
+Accesibilidad: Desde el panel de gestión del tendero, debe ser fácil acceder a los detalles de cada ronda y realizar acciones relacionadas con la gestión de pedidos.
+Para los Miembros del Grupo:
+
+Perfil del Usuario: Una sección en el perfil del miembro que muestre el número total de rondas de pedidos solicitadas y permita ver detalles adicionales.
+Visualización Clara: La interfaz debe ser intuitiva y permitir a los miembros del grupo consultar fácilmente su historial de pedidos.
