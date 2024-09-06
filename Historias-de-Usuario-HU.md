@@ -1,14 +1,229 @@
 # Historias de Usuario
 
-| Nombre | Descripción | Criterios de Aceptación | # Requerimientos Asociados |
-|--------|-------------|------------------------|----------------------------|
-| Registro de Tendero | Como tendero, quiero registrar mi negocio con información básica para poder administrar mis productos y pedidos. | 1. El sistema debe permitir ingresar nombre, negocio, ubicación, correo electrónico y contraseña. 2. Debe haber validaciones para asegurar que los campos obligatorios se completen correctamente. | RF-001 |
-| Registro de Cliente | Como cliente, quiero registrarme en la aplicación utilizando un código compartido por el tendero para unirme a un grupo. | 1. El sistema debe permitir el registro mediante un código de invitación proporcionado por el tendero. 2. Debe validar el código para asegurar que sea válido. | RF-002 |
-| Creación de Grupo por Tendero | Como tendero, quiero crear grupos y generar códigos de invitación para organizar los pedidos de mis clientes. | 1. El tendero debe poder crear grupos con un nombre único. 2. El sistema debe generar un código de invitación para cada grupo creado. | RF-003 |
-| Unión a Grupo por Cliente | Como cliente, quiero unirme a un grupo usando un código de invitación para poder hacer pedidos como parte del grupo. | 1. El sistema debe permitir que los clientes se unan a un grupo usando el código de invitación. 2. Debe validar que el código sea correcto y esté asociado a un grupo existente. | RF-004 |
-| Gestión de Productos | Como tendero, quiero agregar, editar y eliminar productos de mi menú para mantener mi oferta actualizada. | 1. El tendero debe poder ingresar nombre, descripción y precio para los productos. 2. Debe ser posible editar o eliminar productos existentes. 3. Debe haber un filtro para facilitar la búsqueda de productos. | RF-005, RF-006 |
-| Realización de Pedidos | Como cliente, quiero seleccionar productos del menú y enviar el pedido al tendero para que lo procese. | 1. El cliente debe poder seleccionar productos del menú del grupo. 2. El cliente debe enviar el pedido al tendero. | RF-007, RF-008 |
-| Notificaciones de Pedidos | Como tendero, quiero recibir notificaciones en tiempo real cuando se realice un nuevo pedido. Como cliente, quiero recibir notificaciones cuando mi pedido esté listo. | 1. El tendero debe recibir una notificación en tiempo real cuando se haga un pedido. 2. El cliente debe recibir una notificación cuando su pedido esté listo. | RF-009, RF-010 |
-| Visualización del Historial de Pedidos | Como tendero y cliente, quiero ver un historial detallado de todos los pedidos realizados por el grupo para revisar la información de los pedidos. | 1. Debe ser posible visualizar la fecha y hora de cada pedido. 2. Debe incluir la lista completa de productos con precios. 3. Debe mostrar el nombre del miembro que realizó el pedido y el estado del pedido. | RF-011 |
-| Cálculo del Valor Total | Como tendero y cliente, quiero que la aplicación calcule el total individual de cada integrante y el valor total acumulado del grupo. | 1. La app debe calcular y mostrar el total individual de cada integrante del grupo. 2. Debe mostrar el valor total acumulado del grupo. | RF-012 |
-| Control de Rondas | Como tendero y cliente, quiero saber cuántas rondas de pedidos ha solicitado cada integrante del grupo. | 1. La aplicación debe identificar y mostrar el número de rondas de pedidos realizadas por cada integrante del grupo. | RF-013 |
+## Historia de Usuario RF-001
+**Código:** RF-001  
+**Descripción:** Registro único con información básica (nombre, negocio, ubicación, correo electrónico, contraseña)  
+**Usuario:** Tendero  
+**Funcional:** Registro  
+**Rol:** @dianassanchez  
+
+**Como** tendero,  
+**Quiero** registrar una cuenta en la aplicación proporcionando mi nombre, negocio, ubicación, correo electrónico y contraseña,  
+**Para** poder gestionar grupos, productos y pedidos en la plataforma.  
+
+**Detalles:**
+- **Formulario de Registro:**
+  - Campos obligatorios: Nombre, Negocio, Ubicación, Correo Electrónico, Contraseña.
+  - El correo electrónico debe ser único y válido.
+  - La contraseña debe cumplir con los requisitos de seguridad (mínimo 8 caracteres, al menos una letra mayúscula, una letra minúscula, un número y un carácter especial).
+- **Proceso de Registro:**
+  - El tendero completa el formulario y envía la solicitud de registro.
+  - Se envía un correo electrónico de verificación al correo proporcionado.
+  - El tendero debe confirmar su cuenta a través del enlace enviado por correo.
+
+---
+
+## Historia de Usuario RF-002
+**Código:** RF-002  
+**Descripción:** Registro simple solo se registra a través del código compartido por el tendero  
+**Usuario:** Cliente  
+**Funcional:** Registro  
+**Rol:** @dianassanchez  
+
+**Como** cliente,  
+**Quiero** registrarme en la aplicación usando un código de invitación proporcionado por el tendero,  
+**Para** unirme al grupo del tendero y realizar pedidos.  
+
+**Detalles:**
+- **Formulario de Registro con Código:**
+  - Ingreso del código de invitación proporcionado por el tendero.
+  - Campos obligatorios: Nombre, Correo Electrónico, Contraseña.
+- **Proceso de Registro:**
+  - El cliente ingresa el código de invitación en el formulario de registro.
+  - La aplicación verifica la validez del código.
+  - Se envía un correo electrónico de verificación al cliente para confirmar su cuenta.
+  - El cliente debe confirmar su cuenta a través del enlace enviado por correo.
+
+---
+
+## Historia de Usuario RF-003
+**Código:** RF-003  
+**Descripción:** El tendero puede crear grupos, asignarles un nombre único y generar un código de invitación  
+**Usuario:** Tendero  
+**Funcional:** Creación y gestión de grupos  
+**Rol:** @dianassanchez  
+
+**Como** tendero,  
+**Quiero** crear grupos con un nombre único y un código de invitación,  
+**Para** que los clientes puedan unirse a estos grupos y participar en los pedidos.  
+
+**Detalles:**
+- **Formulario de Creación de Grupo:**
+  - Campo obligatorio: Nombre del grupo.
+  - La aplicación genera un código de invitación único al crear el grupo.
+- **Gestión del Grupo:**
+  - El tendero puede visualizar y copiar el código de invitación.
+  - Puede editar el nombre del grupo y regenerar un nuevo código si es necesario.
+  - El tendero también puede eliminar el grupo si ya no es necesario.
+
+---
+
+## Historia de Usuario RF-004
+**Código:** RF-004  
+**Descripción:** Los clientes pueden unirse a un grupo utilizando el código de invitación  
+**Usuario:** Cliente  
+**Funcional:** Creación y gestión de grupos  
+**Rol:** @dianassanchez  
+
+**Como** cliente,  
+**Quiero** unirme a un grupo utilizando el código de invitación proporcionado,  
+**Para** poder participar en los pedidos del grupo y ver el menú.  
+
+**Detalles:**
+- **Formulario de Unión al Grupo:**
+  - Ingreso del código de invitación recibido.
+  - Confirmación de la unión al grupo.
+- **Validaciones:**
+  - La aplicación verifica la validez del código de invitación.
+  - El cliente recibe una confirmación de que se ha unido al grupo.
+
+---
+
+## Historia de Usuario RF-005
+**Código:** RF-005  
+**Descripción:** El tendero puede agregar, editar y eliminar productos de su menú, incluyendo nombre, descripción, precio  
+**Usuario:** Tendero  
+**Funcional:** Gestión de productos  
+**Rol:** @dianassanchez  
+
+**Como** tendero,  
+**Quiero** gestionar los productos en mi menú agregando, editando o eliminando productos,  
+**Para** mantener mi oferta actualizada y disponible para los clientes.  
+
+**Detalles:**
+- **Gestión de Productos:**
+  - **Agregar Producto:** Ingresar nombre, descripción y precio del producto.
+  - **Editar Producto:** Modificar nombre, descripción y precio de un producto existente.
+  - **Eliminar Producto:** Eliminar un producto del menú.
+- **Validaciones:**
+  - Asegurarse de que el nombre y la descripción del producto no estén vacíos.
+  - Verificar que el precio sea un valor numérico positivo.
+
+---
+
+## Historia de Usuario RF-006
+**Código:** RF-006  
+**Descripción:** Filtro para facilitar la búsqueda de productos  
+**Usuario:** Tendero  
+**Funcional:** Gestión de productos  
+**Rol:** @dianassanchez  
+
+**Como** tendero,  
+**Quiero** utilizar filtros para buscar productos en mi menú,  
+**Para** encontrar y gestionar productos de manera más eficiente.  
+
+**Detalles:**
+- **Opciones de Filtro:**
+  - Filtrar por nombre del producto.
+  - Filtrar por descripción del producto.
+  - Filtrar por rango de precio.
+- **Interfaz:**
+  - Los resultados se actualizan en tiempo real a medida que se aplican los filtros.
+  - Opción para restablecer todos los filtros aplicados.
+
+---
+
+## Historia de Usuario RF-007
+**Código:** RF-007  
+**Descripción:** El cliente selecciona los productos del menú del grupo  
+**Usuario:** Cliente  
+**Funcional:** Realización de pedidos  
+**Rol:** @dianassanchez  
+
+**Como** cliente,  
+**Quiero** seleccionar productos del menú del grupo,  
+**Para** realizar un pedido de los productos que deseo.  
+
+**Detalles:**
+- **Interfaz de Selección:**
+  - Listado de productos con opciones para seleccionar y especificar cantidades.
+  - Resumen del pedido antes de enviarlo.
+- **Validaciones:**
+  - Asegurarse de que el cliente seleccione al menos un producto.
+  - Mostrar precios y total parcial del pedido.
+
+---
+
+## Historia de Usuario RF-008
+**Código:** RF-008  
+**Descripción:** El cliente envía el pedido al tendero  
+**Usuario:** Cliente  
+**Funcional:** Realización de pedidos  
+**Rol:** @dianassanchez  
+
+**Como** cliente,  
+**Quiero** enviar mi pedido al tendero,  
+**Para** que mi solicitud sea procesada y gestionada.  
+
+**Detalles:**
+- **Proceso de Envío del Pedido:**
+  - Confirmar y enviar el pedido.
+  - El cliente recibe una notificación de que el pedido ha sido enviado.
+- **Notificaciones:**
+  - El cliente recibe una confirmación de que el pedido ha sido enviado con éxito.
+
+---
+
+## Historia de Usuario RF-009
+**Código:** RF-009  
+**Descripción:** Notificaciones en tiempo real al tendero cuando se realiza un nuevo pedido  
+**Usuario:** Tendero  
+**Funcional:** Notificaciones  
+**Rol:** @dianassanchez  
+
+**Como** tendero,  
+**Quiero** recibir notificaciones en tiempo real sobre nuevos pedidos,  
+**Para** gestionar y procesar los pedidos de manera oportuna.  
+
+**Detalles:**
+- **Sistema de Notificación:**
+  - Notificación instantánea con detalles del nuevo pedido.
+  - Opción para ver los detalles completos del pedido desde la notificación.
+
+---
+
+## Historia de Usuario RF-010
+**Código:** RF-010  
+**Descripción:** Notificaciones al cliente cuando su pedido esté listo  
+**Usuario:** Cliente  
+**Funcional:** Notificaciones  
+**Rol:** @dianassanchez  
+
+**Como** cliente,  
+**Quiero** recibir una notificación cuando mi pedido esté listo,  
+**Para** saber cuándo recoger o recibir mi pedido.  
+
+**Detalles:**
+- **Sistema de Notificación:**
+  - Notificación al cliente indicando que el pedido está listo.
+  - Instrucciones para recoger o recibir el pedido, si es necesario.
+
+---
+
+## Historia de Usuario RF-011
+**Código:** RF-011  
+**Descripción:** Permitir al tendero y a los miembros del grupo visualizar un historial detallado de todos los pedidos realizados por el grupo  
+**Usuario:** Tendero, Cliente  
+**Funcional:** Historial de Pedidos del Grupo  
+**Rol:** @dianassanchez  
+
+**Como** tendero o miembro del grupo,  
+**Quiero** consultar un historial detallado de todos los pedidos realizados por el grupo,  
+**Para** revisar y analizar la información de pedidos pasados.  
+
+**Detalles:**
+- **Historial Detallado:**
+  - Mostrar fecha y hora del pedido.
+  - Lista completa de productos con precios.
+  - Nombre del miembro que realizó el pedido.
+  - Estado del pedido.
