@@ -1,4 +1,4 @@
-## Historia de Usuario RF-001
+# Historia de Usuario RF-001
 
 | **Código** | **Descripción** | **Usuario** | **Funcional** | **Rol** |
 |------------|-----------------|-------------|---------------|---------|
@@ -34,7 +34,7 @@
 
 ---
 
-## Historia de Usuario RF-002
+# Historia de Usuario RF-002
 
 | **Código** | **Descripción** | **Usuario** | **Funcional** | **Rol** |
 |------------|-----------------|-------------|---------------|---------|
@@ -67,7 +67,7 @@
 
 ---
 
-## Historia de Usuario RF-003
+# Historia de Usuario RF-003
 
 | **Código** | **Descripción** | **Usuario** | **Funcional** | **Rol** |
 |------------|-----------------|-------------|---------------|---------|
@@ -96,7 +96,7 @@
 
 ---
 
-## Historia de Usuario RF-005
+# Historia de Usuario RF-005
 
 | **Código** | **Descripción** | **Usuario** | **Funcional** | **Rol** |
 |------------|-----------------|-------------|---------------|---------|
@@ -130,7 +130,7 @@
 
 ---
 
-## Historia de Usuario RF-006
+# Historia de Usuario RF-006
 
 | **Código** | **Descripción** | **Usuario** | **Funcional** | **Rol** |
 |------------|-----------------|-------------|---------------|---------|
@@ -154,157 +154,124 @@
 
 - **Validaciones:**
   - **Nombre del Producto:** Asegurarse de que el campo de búsqueda no esté vacío y sea sensible a las coincidencias parciales.
-  - **Descripción del Producto:** Verificar que el texto ingresado sea relevante y se aplique correctamente en la búsqueda.
-  - **Rango de Precio:** Validar que el rango de precios esté correctamente definido y sea lógico (mínimo ≤ máximo).
+  - **Descripción del Producto:** Validar que la búsqueda en la descripción sea correcta y eficiente.
+  - **Rango de Precio:** Verificar que el rango de precios sea numérico y que el valor mínimo sea menor que el valor máximo.
+
+- **Interacción del Usuario:**
+  - **Filtros Aplicables:** Facilitar la selección y combinación de filtros para obtener los resultados deseados.
+  - **Actualización y Restablecimiento:** Proporcionar opciones claras para aplicar y restablecer filtros de búsqueda.
 
 ---
 
-## Historia de Usuario RF-007
+# Historia de Usuario RF-007
 
 | **Código** | **Descripción** | **Usuario** | **Funcional** | **Rol** |
 |------------|-----------------|-------------|---------------|---------|
-| RF-007     | El cliente selecciona productos del menú del grupo, especifica cantidades y revisa un resumen del pedido antes de enviarlo | Cliente | Realización de pedidos | @dianassanchez |
+| RF-007     | Los clientes pueden seleccionar productos del menú del grupo, especificar cantidades y revisar un resumen del pedido antes de enviarlo | Cliente | Realización de pedidos | @dianassanchez |
 
 **Como** cliente,  
 **Quiero** seleccionar productos del menú del grupo, especificar las cantidades deseadas y revisar un resumen del pedido antes de enviarlo,  
-**Para** asegurarme de que mi pedido sea correcto y conforme a mis necesidades.
+**Para** asegurarme de que mi pedido sea correcto y completo antes de confirmarlo.
 
 **Detalles:**
 
-- **Interfaz de Selección:**
-  - **Listado de Productos:** Visualizar todos los productos disponibles en el menú del grupo.
-  - **Selección de Productos:** Marcar los productos que deseo y especificar la cantidad para cada uno.
+- **Selección de Productos:**
+  - **Menú del Grupo:** Mostrar el menú de productos disponibles para el grupo.
+  - **Cantidad:** Permitir seleccionar la cantidad de cada producto deseado.
 
 - **Resumen del Pedido:**
-  - **Revisión del Pedido:** Ver un resumen completo del pedido que incluya los productos seleccionados, cantidades, precios individuales y total parcial.
-  - **Confirmación del Pedido:** Opción para revisar y confirmar el pedido antes de enviarlo.
+  - **Visualización:** Mostrar un resumen detallado del pedido con los productos seleccionados, cantidades y precios.
+  - **Edición:** Opción para modificar las cantidades o eliminar productos antes de finalizar el pedido.
 
-- **Validaciones:**
-  - **Selección Mínima:** Validar que al menos un producto haya sido seleccionado antes de permitir el envío del pedido.
-  - **Total Parcial:** Mostrar el total parcial del pedido y los precios individuales de los productos para asegurar la transparencia.
-
-- **Interfaz de Usuario:**
-  - **Formulario de Selección:** Debe ser fácil de usar, con campos claros para seleccionar productos y especificar cantidades.
-  - **Resumen Detallado:** Debe proporcionar una vista completa del pedido con todos los detalles necesarios antes de la confirmación final.
+- **Proceso de Envío:**
+  - **Confirmación:** Opción para confirmar el pedido después de revisar el resumen.
+  - **Notificación:** El cliente recibe una notificación de confirmación del pedido y el tendero recibe una notificación de nuevo pedido.
 
 ---
 
-## Historia de Usuario RF-008
+# Historia de Usuario RF-008
 
 | **Código** | **Descripción** | **Usuario** | **Funcional** | **Rol** |
 |------------|-----------------|-------------|---------------|---------|
-| RF-008     | El cliente envía el pedido al tendero y notifica al tendero con detalles del pedido | Cliente | Realización de pedidos | @dianassanchez |
-
-**Como** cliente,  
-**Quiero** enviar mi pedido al tendero,  
-**Para** que mi solicitud sea procesada y gestionada, y que el tendero reciba una notificación con los detalles del pedido.
-
-**Detalles:**
-
-- **Proceso de Envío del Pedido:**
-  - **Confirmación y Envío:** El cliente revisa el resumen del pedido y hace clic en el botón para enviar el pedido.
-  - **Notificación al Cliente:** El cliente recibe una notificación de confirmación indicando que el pedido ha sido enviado con éxito.
-
-- **Notificación al Tendero:**
-  - **Contenido de la Notificación:** El tendero recibe una notificación en la aplicación que incluye:
-    - Nombre del grupo que realizó el pedido.
-    - Nombre del cliente que realizó el pedido.
-    - Detalles de los productos y cantidades solicitadas.
-    - Total del pedido.
-  - **Acciones Disponibles:** El tendero puede revisar los detalles del pedido desde la notificación.
-
----
-
-## Historia de Usuario RF-009
-
-| **Código** | **Descripción** | **Usuario** | **Funcional** | **Rol** |
-|------------|-----------------|-------------|---------------|---------|
-| RF-009     | Notificaciones en tiempo real al tendero cuando se realiza un nuevo pedido | Tendero | Notificaciones | @dianassanchez |
+| RF-008     | Notificación al tendero cuando el cliente envía un pedido, con detalles del grupo, productos y nombre del cliente | Tendero | Notificaciones de pedidos | @dianassanchez |
 
 **Como** tendero,  
-**Quiero** recibir notificaciones en tiempo real sobre nuevos pedidos,  
-**Para** gestionar y procesar los pedidos de manera oportuna.
+**Quiero** recibir una notificación cuando un cliente envíe un pedido,  
+**Para** poder ver los detalles del pedido, incluyendo el grupo al que pertenece, los productos solicitados y el nombre del cliente.
 
 **Detalles:**
 
-- **Sistema de Notificación:**
-  - **Notificación instantánea** con detalles del nuevo pedido, incluyendo el nombre del grupo y el cliente que realizó el pedido.
-  - **Al abrir la notificación,** se muestra una lista de productos solicitados.
-  - **Opciones para marcar el pedido** como "Recibido" o "Enviado".
-  - **Al seleccionar "Enviado",** el pedido se marca como despachado al cliente y se actualiza el estado del pedido.
+- **Notificación en Tiempo Real:**
+  - **Contenido:** Incluir detalles del grupo, productos solicitados y nombre del cliente en la notificación.
+  - **Opciones:** Opción para marcar el pedido como 'Recibido' o 'Enviado'.
+
+- **Acciones en Notificación:**
+  - **Marcar como Recibido:** Cambia el estado del pedido a 'Recibido'.
+  - **Marcar como Enviado:** Cambia el estado del pedido a 'Enviado' y notifica al cliente sobre el estado del pedido.
 
 ---
 
-## Historia de Usuario RF-010
+# Historia de Usuario RF-010
 
 | **Código** | **Descripción** | **Usuario** | **Funcional** | **Rol** |
 |------------|-----------------|-------------|---------------|---------|
-| RF-010     | Notificaciones y visualización del estado del pedido al cliente cuando su pedido esté listo | Cliente | Notificaciones y seguimiento del estado del pedido | @dianassanchez |
+| RF-010     | El cliente puede ver el estado del pedido y recibir una notificación cuando esté listo | Cliente | Seguimiento de pedidos | @dianassanchez |
 
 **Como** cliente,  
-**Quiero** recibir notificaciones cuando mi pedido esté listo y poder ver el estado del pedido,  
-**Para** saber cuándo recoger o recibir mi pedido y seguir el progreso del mismo.
+**Quiero** ver el estado de mi pedido y recibir una notificación cuando esté listo,  
+**Para** saber cuándo puedo recoger o recibir mi pedido.
 
 **Detalles:**
 
-- **Sistema de Notificación:**
-  - **Notificación al cliente** indicando que el pedido está listo.
-  - **Instrucciones claras** para recoger o recibir el pedido, si es necesario.
+- **Visualización del Estado:**
+  - **Estado del Pedido:** Mostrar el estado actual del pedido (por ejemplo, 'En proceso', 'Listo para recoger', 'Enviado') en la interfaz del cliente.
 
-- **Visualización del Estado del Pedido:**
-  - **El cliente puede ver** el estado actual del pedido (e.g., "En preparación", "Listo para recoger", "Enviado").
-  - **Se proporciona una sección** en la aplicación donde el cliente puede consultar el estado de todos sus pedidos actuales y pasados.
-
-- **Interfaz de Usuario:**
-  - **Notificación visible** y accesible desde la pantalla principal de la aplicación.
-  - **Sección de "Mis Pedidos"** con información detallada sobre el estado y la historia de cada pedido.
+- **Notificación de Pedido Listo:**
+  - **Envío de Notificación:** Enviar una notificación al cliente cuando el pedido esté listo para recoger o recibir.
+  - **Contenido de la Notificación:** Incluir detalles sobre el estado del pedido y cualquier instrucción adicional si es necesario.
 
 ---
 
-## Historia de Usuario RF-011
+# Historia de Usuario RF-011
 
 | **Código** | **Descripción** | **Usuario** | **Funcional** | **Rol** |
 |------------|-----------------|-------------|---------------|---------|
-| RF-011     | Permitir al tendero y a los miembros del grupo visualizar un historial detallado de todos los pedidos realizados por el grupo | Tendero, Cliente | Historial de Pedidos del Grupo | @dianassanchez |
+| RF-011     | El tendero y los miembros del grupo pueden visualizar un historial detallado de todos los pedidos realizados por el grupo | Tendero y Miembros del Grupo | Historial de pedidos | @dianassanchez |
 
-**Como** tendero o miembro del grupo,  
-**Quiero** consultar un historial detallado de todos los pedidos realizados por el grupo,  
-**Para** revisar y analizar la información de pedidos pasados, incluyendo los detalles de los pedidos y el estado de cada uno.
+**Como** tendero y miembros del grupo,  
+**Queremos** visualizar un historial detallado de todos los pedidos realizados por el grupo,  
+**Para** revisar la información de pedidos pasados, incluyendo fecha, productos, nombres de los clientes y estado de los pedidos.
 
 **Detalles:**
 
-- **Historial Detallado:**
-  - **Mostrar la fecha y hora** del pedido.
-  - **Incluir una lista completa** de productos con sus precios.
-  - **Mostrar el nombre del miembro** que realizó el pedido.
-  - **Indicar el estado actual** del pedido (Pendiente, Enviado, Entregado).
+- **Visualización del Historial:**
+  - **Detalles:** Mostrar la fecha, productos, nombres de los clientes y estado de los pedidos en una lista detallada.
+  - **Filtros:** Opciones para filtrar y buscar en el historial por fecha, estado del pedido, o nombre del cliente.
 
-- **Interfaz:**
-  - **Mostrar el historial de pedidos** en una vista clara y organizada.
-  - **Incluir filtros** para buscar por fecha, estado, o nombre del miembro.
-  - **Permitir la búsqueda** por palabra clave en la descripción del producto.
+- **Interfaz de Usuario:**
+  - **Lista de Pedidos:** Presentar el historial en un formato claro y accesible.
+  - **Opciones de Búsqueda:** Facilitar la búsqueda y filtrado para navegar por el historial de manera efectiva.
 
-##Historia de Usuario RF-012
+---
 
-Título: Control de Rondas de Pedidos por Integrante del Grupo
+# Historia de Usuario RF-012
 
-Como tendero o miembro del grupo,
-Quiero poder ver cuántas rondas de pedidos ha solicitado cada integrante del grupo,
-Para que pueda hacer un seguimiento del número de pedidos realizados y gestionar de manera efectiva la distribución y el control de las solicitudes de pedidos.
+| **Código** | **Descripción** | **Usuario** | **Funcional** | **Rol** |
+|------------|-----------------|-------------|---------------|---------|
+| RF-012    | La aplicación identifica el número de rondas de pedidos solicitadas por cada integrante del grupo | Tendero y Miembros del Grupo | Seguimiento de pedidos | @dianassanchez |
 
-Criterios de Aceptación:
+**Como** tendero y miembros del grupo,  
+**Queremos** ver cuántas rondas de pedidos ha realizado cada integrante del grupo,  
+**Para** tener un seguimiento claro del historial de pedidos de cada miembro.
 
-Registro de Rondas:
+**Detalles:**
 
-La aplicación debe registrar cada ronda de pedidos realizada por los miembros del grupo de forma precisa.
-Visualización de Rondas:
+- **Número de Rondas de Pedidos:**
+  - **Visualización:** Mostrar el número total de rondas de pedidos realizadas por cada miembro del grupo.
+  - **Desglose:** Proporcionar detalles de cada ronda de pedido, incluyendo fecha y productos solicitados.
 
-El tendero debe tener acceso a una vista consolidada del número de rondas de pedidos realizadas por cada miembro del grupo.
-Los miembros del grupo deben poder ver el historial de sus propias rondas de pedidos.
-Detalles y Filtros:
+- **Interfaz de Usuario:**
+  - **Reporte de Rondas de Pedidos:** Presentar la información de manera clara y ordenada.
+  - **Opciones de Filtro y Búsqueda:** Facilitar la búsqueda y filtrado por miembro del grupo o fecha de pedido.
 
-La información debe incluir detalles como la fecha del pedido y la cantidad de productos solicitados.
-Debe haber opciones para filtrar y buscar rondas de pedidos por miembro, fecha y estado.
-Notificaciones:
 
-Se deben enviar notificaciones relevantes sobre el historial de rondas de pedidos a los usuarios cuando se produzcan cambios importantes
