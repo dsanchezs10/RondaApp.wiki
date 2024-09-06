@@ -13,13 +13,11 @@
 
 **Detalles:**
 - **Formulario de Registro:**
-  - Campos obligatorios: Nombre, Negocio, Ubicación, Correo Electrónico, Contraseña.
-  - El correo electrónico debe ser único y válido.
+  - Campos obligatorios: Nombre del Negocio, Ubicación, Correo Electrónico, Contraseña.
   - La contraseña debe cumplir con los requisitos de seguridad (mínimo 8 caracteres, al menos una letra mayúscula, una letra minúscula, un número y un carácter especial).
 - **Proceso de Registro:**
   - El tendero completa el formulario y envía la solicitud de registro.
   - Se envía un correo electrónico de verificación al correo proporcionado.
-  - El tendero debe confirmar su cuenta a través del enlace enviado por correo.
 
 ---
 
