@@ -1,7 +1,6 @@
-## Mapa conceptual
+## Modelo conceptual
 
-![Diagrama](https://www.planttext.com/api/plantuml/png/bLNDRjim3BxxARJRXgqlaCFGekswmreKRT4x8p4f1raAA3d0_XvfXw6tNVDYeotBjkoqm7AAI8hwley_FWqHE3QrhTuOt913TNTv_d1sS_NbKcaB8LJZ-G6TGVRgHwNazruvNwyPym6tNfFlJysQD6WwFBlUe3qpUeKMTMGna_Q3nqM6W8S_a2sCm5VSxFpRTxrfYo6ITy2tx4sZu-XXrBGclaL3PhIYsnFmZO-qoK06dpmO6YkqFrE8dWdiw0Ah6mlyuEFKsYBqOhxppa0G-wzg8ikv9NGH1rdquTdGrYk3YWH6B7G8hGBwE9K4UiQav_VVLFR8tOM1Iu6vK_Tu8L-53r8bGtnDA3Sco2tL99JcTW6HMOQfSGdNq9uayHM455gWpJcE0pOODDDk2dFNgkPBp2DO8wHuWNtnQ5U7uSaDwgVSe4-UyryhJA3LQfTvvhHYDvCUtn3NarSrE8rs-MfHv-7nIBkSgaONu2iMBJDlbddIGUuBJAn2IKjzcrAQCqbYliGhzT_ynKUmFdNUoA4xaUigtO0jpA2RMWPlJDmFucG1E6JWJw1Zmx0OmJIX5vWcTEoJmz-wtLXI7-uylPsCJ6mQZs6cSn-6oBHkobRCc-_avEV7VdPMwbpMb2YNLrCPDBJiIfsr_OSVKj_9XRxXPl6fsrRghYqXlfYtx8-LkdJxm-zPp95ohrg9kbALePCwIKWINTxU99dBsBd8WbKa4X6gAg_0GfzxL8ryJsg10AspNonby4Id-s4rpaAoD3tNmZdN8ybNnhokHn5QwF7Ohz2gIfJcW5j1v2uMxh6EOEaxJ7r7SLp3CidHgcoxVfo6BGlIMmHnZ-D5oDMfbBRzxFy3)
-
+![Diagrama](https://www.planttext.com/api/plantuml/png/dLJ1Rjim3BtxAuXSccv9iLsD8IYm06k1jIYs_e0YCnu7MGmeES0sx8Dst3VqnqRPLcS7yL3i4jaK-VmU7yFh48t4jd751MnnJnx1cG1MVp30GSXREXYdpvOzX3Q0YKAxDdA0Rz0y_OfSSIYAL13W4Ns5ml2Z05XxRdQ29NpM0bzt4QpP4ez3xOwiqPWV1osB84yZFefIUlfjHk7NLj381saFl9n-xRA4BfoIJ2rO6taGhbeRJpDNK66mGeSnYPKgnuxfLe_6ECNBzGaIAueZHAfAkFKHQvGL_2VyaQdge1qrvC-3ZzAEA3SK8WiPzw1qr8IbNd_KsBl-VPFIF4VQQuVbliKZznVBGtUeekxCe3-pYUyTeNvlpiGNczDwae2zEvOhglcSE-gWe--gT-0so0vPo_2-MO4rFb9bj9_3tT2LpMMMqkDPsf7S3y9JsvSD-c2-ZeTZghWZCwytKR_rHxNyP53pQDqHQfMgx3jNvXPE_Rf3t_xrAEjwgPdFP7Fb7DypyvR29nCtmki-qAFjqNunDopguzP4VAG6-zePKxh-pDcIBb7NIyMJlwnnjdL67ZaQbrIE25t09tHTatNVQ0Dbl8oAl5mMRnUmNiFYpTNLgyNWNGbf5SoaF7UiX5e9ARmf-h9fNXxy4g8-uDcSeLib37DRvABX_X-PnRMoIvls3m00)
 
 
 | **Concepto**              | **Descripción**                                                                                         | **Relación con la Aplicación**            |
