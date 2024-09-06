@@ -1,8 +1,5 @@
 
 
-# Requerimientos Funcionales
-
-# Historias de Usuario
 
 ## Requerimientos Funcionales
 
