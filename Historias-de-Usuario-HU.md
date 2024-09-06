@@ -8,7 +8,7 @@
 **Rol:** @dianassanchez  
 
 **Como** tendero,  
-**Quiero** registrar una cuenta en la aplicación proporcionando mi nombre, negocio, ubicación, correo electrónico y contraseña,  
+**Quiero** registrar una cuenta en la aplicación proporcionando con el nombre del negocio, ubicación, correo electrónico y contraseña,  
 **Para** poder gestionar grupos, productos y pedidos en la plataforma.  
 
 **Detalles:**
