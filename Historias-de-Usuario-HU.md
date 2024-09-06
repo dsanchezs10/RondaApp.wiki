@@ -2,7 +2,7 @@
 
 ## Historia de Usuario RF-001
 **Código:** RF-001  
-**Descripción:** Registro único con información básica (nombre, negocio, ubicación, correo electrónico, contraseña)  
+**Descripción:** Registro único con información básica (nombre del negocio, ubicación, correo electrónico, contraseña)  
 **Usuario:** Tendero  
 **Funcional:** Registro  
 **Rol:** @dianassanchez  
