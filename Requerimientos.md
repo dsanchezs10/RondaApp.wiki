@@ -24,14 +24,12 @@
 
 - **Proceso de Registro:**
   - El tendero completa y envía el formulario de registro.
-  - La aplicación debe enviar un correo electrónico de verificación a la dirección proporcionada.
+  - La aplicación debe enviar un correo electrónico de verificación a la dirección proporcionada "correo".
   - El tendero debe verificar su dirección de correo electrónico mediante un enlace de confirmación.
-  - Una vez confirmado, el tendero puede acceder a la aplicación con sus credenciales.
-
+  
 - **Confirmación y Acceso:**
   - La aplicación debe proporcionar una confirmación de registro exitoso.
-  - Debe ofrecer una guía para acceder al panel de gestión tras la confirmación del correo electrónico.
-
+ 
 ---
 
 ## Requerimiento RF-002
