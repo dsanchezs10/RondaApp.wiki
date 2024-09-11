@@ -5,7 +5,7 @@ Para solucionar este problema, Se implementó RondaApp, una aplicación móvil d
 
 **¿Cómo funciona RondaApp?**
 
-* _Creación de grupos_: el rol **tendero**, como administrador, tiene el control total sobre la creación de grupos. Al crear un grupo, genera un código de invitación que comparte con los miembros.
+* _Creación de grupos_: el rol **tendero**, como administrador, tiene el control total sobre la creación de grupos. Al crear un grupo, genera un código Qr de invitación que comparte con los miembros.
 * _Unirse a un grupo_: el  rol **clientes** simplemente ingresan el código de invitación proporcionado para unirse al grupo correspondiente.
 * _Realizar pedidos_: Una vez dentro del grupo, cada miembro puede realizar pedidos individuales de bebidas o aperitivos. Estos pedidos se registran automáticamente en la aplicación.
 * _Notificaciones en tiempo real_: el rol **tendero**  recibe una notificación instantánea cada vez que alguien realiza un pedido, lo que le permite preparar las bebidas de manera eficiente.
