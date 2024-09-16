@@ -9,7 +9,7 @@
 ## Análisis
 
 1. [Requerimientos](https://github.com/dsanchezs10/RondaApp/wiki/Requerimiento)
-2. [Historias de Usuario](link-a-la-página)
+2. [Historias de Usuario](https://github.com/dsanchezs10/RondaApp/wiki/Historias-de-Usuario-HU)
 
 ---
 
