@@ -1,7 +1,7 @@
 ## Modelo Conceptual
 
 1. [Enunciado Del Proyecto](https://github.com/dsanchezs10/RondaApp/wiki/Enunciado-del-proyecto)
-2. [Modelo Conceptual](link-a-la-página)
+2. [Modelo Conceptual](https://github.com/dsanchezs10/RondaApp/wiki/Modelo-Conceptual)
 3. [Cronograma](link-a-la-página)
 
 ---
