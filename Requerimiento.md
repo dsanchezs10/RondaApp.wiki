@@ -1,4 +1,5 @@
 ## Funcionalidades para Tenderos
+El tendero es el encargado de gestionar la tienda o cantina, y con la ayuda de RondaApp, puede organizar y controlar los pedidos de los clientes de manera efectiva. Su rol incluye la creación y gestión de grupos de clientes, administración de productos, manejo de pedidos, y recepción de notificaciones sobre el estado de los pedidos.
 
 | Código | Descripción                                                                                                            |
 |--------|------------------------------------------------------------------------------------------------------------------------|
@@ -12,6 +13,7 @@
 | RF08   | **Control de Rondas**: Rastrear cuántas rondas de pedidos ha solicitado cada cliente. |
 
 ## Funcionalidades para Clientes
+ El cliente es el usuario que realiza pedidos en la tienda. Con RondaApp, el cliente puede unirse a un grupo, visualizar el menú de productos, realizar pedidos, y recibir notificaciones sobre el estado de sus pedidos. La aplicación también le permite consultar el historial de sus pedidos y calcular el total a pagar
 
 | Código | Descripción                                                                                                            |
 |--------|------------------------------------------------------------------------------------------------------------------------|
