@@ -1,16 +1,18 @@
+| Código  | Descripción                                             | Rol      | Usuario Funcionalidad                                  |
+|---------|---------------------------------------------------------|----------|--------------------------------------------------------|
+| RF01    | Registro de tenderos                                    | Tendero  | Crear cuenta con nombre, negocio, ubicación, etc.       |
+| RF02    | Creación y gestión de grupos                            | Tendero  | Crear grupos de clientes con código de invitación       |
+| RF03    | Gestión de productos                                    | Tendero  | Agregar, editar y eliminar productos del menú           |
+| RF04    | Realización de pedidos                                  | Tendero  | Recibir y gestionar pedidos de los clientes             |
+| RF05    | Notificaciones en tiempo real                           | Tendero  | Recibir notificaciones sobre nuevos pedidos             |
+| RF06    | Historial de pedidos del grupo                          | Tendero  | Consultar historial detallado de pedidos del grupo      |
+| RF07    | Cálculo del valor total                                 | Tendero  | Calcular el total de consumo individual y grupal        |
+| RF08    | Control de rondas                                       | Tendero  | Rastrear cuántas rondas ha solicitado cada cliente      |
+| RC01    | Registro de clientes                                    | Cliente  | Unirse a un grupo mediante código de invitación         |
+| RC02    | Visualización del menú                                  | Cliente  | Ver el menú de productos disponible en el grupo         |
+| RC03    | Realización de pedidos                                  | Cliente  | Seleccionar y enviar pedidos al tendero                 |
+| RC04    | Notificaciones en tiempo real                           | Cliente  | Recibir notificaciones sobre el estado de sus pedidos   |
+| RC05    | Historial de pedidos del grupo                          | Cliente  | Consultar el historial de pedidos del grupo             |
+| RC06    | Cálculo del valor total                                 | Cliente  | Revisar el total de consumo individual y grupal         |
+| RC07    | Control de rondas                                       | Cliente  | Ver cuántas rondas de pedidos ha solicitado el cliente  |
 
-## Requerimientos Funcionales
-
-| Código  | Descripción                                                                                                 | Rol     | Usuario/Funcional |
-| ------- | ----------------------------------------------------------------------------------------------------------- | ------- | ----------------- |
-| **RF01** | Crear grupos: El tendero puede crear grupos de clientes y generar un código QR para invitar a los miembros del grupo. | Tendero | Funcional |
-| **RF02** | Unirse a un grupo: Los clientes pueden ingresar el código de invitación para unirse a un grupo existente.    | Cliente | Funcional |
-| **RF03** | Realizar pedidos: Los clientes dentro de un grupo pueden realizar pedidos de bebidas o aperitivos.           | Cliente | Funcional |
-| **RF04** | Notificaciones: El tendero recibe notificaciones instantáneas cuando un cliente realiza un pedido.           | Tendero | Funcional |
-| **RF05** | Validar y confirmar pedidos: El tendero puede marcar los pedidos como "entregados" después de haberlos servido. | Tendero | Funcional |
-| **RF06** | Historial detallado: La aplicación mantiene un registro completo de todos los pedidos realizados por cada grupo. | Tendero | Funcional |
-| **RF07** | Control de rondas: La aplicación rastrea cuántas rondas ha pedido cada miembro de un grupo.                  | Tendero | Funcional |
-| **RF08** | Facturas individuales y grupales: Al final de la noche, se generan facturas detalladas tanto individuales como grupales. | Tendero | Funcional |
-| **RF09** | Crear lista de productos: El tendero puede crear una lista de productos, especificando nombre, descripción y cantidad. | Tendero | Funcional |
-| **RF10** | Asignar lista de productos a grupos: El tendero puede asignar la lista de productos creada a los grupos ya registrados en la aplicación. | Tendero | Funcional |
-| **RF11** | Registro del tendero con establecimiento y dirección: Al registrarse, el tendero proporciona el nombre de su establecimiento y la dirección. Estos datos se guardan en su perfil. | Tendero | Funcional |
