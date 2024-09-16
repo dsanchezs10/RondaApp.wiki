@@ -8,7 +8,7 @@
 
 ## Análisis
 
-1. [Requerimientos](link-a-la-página)
+1. [Requerimientos](https://github.com/dsanchezs10/RondaApp/wiki/Requerimiento)
 2. [Historias de Usuario](link-a-la-página)
 
 ---
