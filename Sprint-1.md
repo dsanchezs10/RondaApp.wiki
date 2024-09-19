@@ -1,1 +1,1 @@
-Historias usuario 1 -- 
+Historias usuario : Registro de Tendero 
