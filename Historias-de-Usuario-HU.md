@@ -1,3 +1,4 @@
+HU Tenero
 | ID   | Título                                | Cómo    | Descripción                                                                                          |
 |------|---------------------------------------|---------|------------------------------------------------------------------------------------------------------|
 | TU01 | Registro de Tendero                   | Como    | tendero                                                                                             |
@@ -25,6 +26,8 @@
 |      |                                       | Quiero  | rastrear cuántas rondas de pedidos ha solicitado cada cliente                                        |
 |      |                                       | Para que| pueda asegurar una distribución equitativa de los gastos.                                           |
 
+
+HU Cliente
 
 | ID   | Título                                | Cómo    | Descripción                                                                                          |
 |------|---------------------------------------|---------|------------------------------------------------------------------------------------------------------|
