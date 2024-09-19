@@ -1,4 +1,4 @@
-HU Tenero
+* HU Tendero
 | ID   | Título                                | Cómo    | Descripción                                                                                          |
 |------|---------------------------------------|---------|------------------------------------------------------------------------------------------------------|
 | TU01 | Registro de Tendero                   | Como    | tendero                                                                                             |
@@ -27,7 +27,7 @@ HU Tenero
 |      |                                       | Para que| pueda asegurar una distribución equitativa de los gastos.                                           |
 
 
-HU Cliente
+* HU Cliente
 
 | ID   | Título                                | Cómo    | Descripción                                                                                          |
 |------|---------------------------------------|---------|------------------------------------------------------------------------------------------------------|
