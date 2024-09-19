@@ -8,7 +8,7 @@
 | TU06 | 006  | Historial de Pedidos del Grupo        | L           | 4     |          |          |          |          | X        | X        | X        |          |
 | TU07 | 007  | Cálculo del Valor Total               | M           | 3     |          |          |          |          |          | X        | X        |          |
 | TU08 | 008  | Control de Rondas                     | S           | 2     |          |          |          |          |          |          | X        | X        |
-| CU01 | 009  | Registro de Cliente                   | XC          | 1     | X        | X        |          |          |          |          |          |          |
+| CU01 | 009  | Registro de Cliente                   | XS          | 1     | X        | X        |          |          |          |          |          |          |
 | CU02 | 010  | Visualización y Gestión de Productos  | M           | 3     |          |          | X        | X        |          |          |          |          |
 | CU03 | 011  | Realización de Pedidos                | M           | 3     |          |          |          | X        | X        | X        |          |          |
 | CU04 | 012  | Notificaciones sobre el Estado del Pedido | S        | 2     |          |          |          |          |          | X        | X        |          |
