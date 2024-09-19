@@ -12,4 +12,4 @@
 | CU02 | 010  | Visualización y Gestión de Productos  | M           | 6     |          |  x        |         |   x     |          |          |          |          |
 | CU03 | 011  | Realización de Pedidos                | M           | 6     |          |          |   x       |         |         |        |          |          |
 | CU04 | 012  | Notificaciones sobre el Estado del Pedido | S        | 4     |          |          |          |          |          |         |     x    |          |
-| CU05 | 013  | Historial de Pedidos y Cálculo de Costos | L         | 7     |          |          |          |          |    x      |          |   x       | X        |
+| CU05 | 013  | Historial de Pedidos y Cálculo de Costos | L         | 7     |          |          |          |          |    x      |          |          |        |
