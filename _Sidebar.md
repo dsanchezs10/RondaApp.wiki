@@ -14,3 +14,5 @@
 ---
 
 1. [Backlog](https://github.com/dsanchezs10/RondaApp/wiki/Backlog)
+2. Sprint
+3. Daily
