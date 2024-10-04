@@ -7,7 +7,7 @@
 
 | Código | Historia de Usuario                                | Descripción                                                                                                     |
 |--------|----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| RF01   | Registro de Tendero                                | Implementar el sistema de registro con autenticación básica.                                                  |
+| RF01(https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF01)   | Registro de Tendero                                | Implementar el sistema de registro con autenticación básica.                                                  |
 | RF02   | Creación y Gestión de Grupos                       | Permitir que el tendero cree y gestione grupos de clientes, y genere un código QR.                             |
 | RC01   | Registro de Cliente                                | Permitir que los clientes se registren en un grupo escaneando un código QR.                                   |
 
