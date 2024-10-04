@@ -2,10 +2,9 @@
 
 | ID   | Título                                | Descripcion     | criterio aceptacion                                                                                |
 |------|---------------------------------------|---------|------------------------------------------------------------------------------------------------------|
-| TU01 | Registro de Tendero                   | Como tendero, quiero poder crear una cuenta proporcionando mi información básica (nombre, negocio, correo y contraseña).   | - El tendero puede registrarse y recibir un correo de confirmación.                                                                                         |                                                                            |                                                                           
+| RF01 | Registro de Tendero                   | Como tendero, quiero poder crear una cuenta proporcionando mi información básica (nombre, negocio, correo y contraseña).   | - El tendero puede registrarse y recibir un correo de confirmación.                                                                                         |                                                                            |                                                                           
 | TU02 | Creación y Gestión de Grupos          | Como    | tendero                                                                                             |
-|      |                                       | Quiero  | crear y gestionar grupos de clientes                                                                |
-|      |                                       | Para que| pueda invitar a clientes mediante un código QR y organizar pedidos por grupo.                       |
+|
 | TU03 | Gestión de Productos                  | Como    | tendero                                                                                             |
 |      |                                       | Quiero  | agregar, editar o eliminar productos del menú                                                        |
 |      |                                       | Para que| pueda ofrecer una lista actualizada de productos a los clientes.                                     |
