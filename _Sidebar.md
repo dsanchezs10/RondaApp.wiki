@@ -14,6 +14,7 @@
 - [RF06 - Historial de Pedidos por Grupo](#rf06---historial-de-pedidos-por-grupo)
 - [RF07 - Cálculo del Valor Total](#rf07---cálculo-del-valor-total)
 - [RF08 - Control de Rondas](#rf08---control-de-rondas)
+### Cliente
 - [RC01 - Registro de Cliente](#rc01---registro-de-cliente)
 - [RC02 - Visualización de Productos](#rc02---visualización-de-productos)
 - [RC03 - Realización de Pedidos](#rc03---realización-de-pedidos)
