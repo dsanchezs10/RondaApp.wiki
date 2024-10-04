@@ -4,6 +4,10 @@
 2. [Modelo Conceptual](https://github.com/dsanchezs10/RondaApp/wiki/Modelo-Conceptual)
 
 ----
+## Análisis
+
+1. [Requerimientos](https://github.com/dsanchezs10/RondaApp/wiki/Requerimiento)
+
 # Historia de usuarios
 ### Tendero
 - [RF01 - Registro de Tendero](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF01)
@@ -27,7 +31,7 @@
 ## Análisis
 
 1. [Requerimientos](https://github.com/dsanchezs10/RondaApp/wiki/Requerimiento)
-2. [Historias de Usuario](https://github.com/dsanchezs10/RondaApp/wiki/Historias-de-Usuario-HU)
+
 
 ---
 
