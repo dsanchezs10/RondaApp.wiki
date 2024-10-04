@@ -13,7 +13,7 @@
 - [RF05 - Notificaciones en Tiempo Real](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF05)
 - [RF06 - Historial de Pedidos por Grupo](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF06)
 - [RF07 - Cálculo del Valor Total](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF07)
-- [RF08 - Control de Rondas](#rf08---control-de-rondas)
+- [RF08 - Control de Rondas](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF08)
 ### Cliente
 - [RC01 - Registro de Cliente](#rc01---registro-de-cliente)
 - [RC02 - Visualización de Productos](#rc02---visualización-de-productos)
