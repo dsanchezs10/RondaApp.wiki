@@ -4,7 +4,7 @@
 2. [Modelo Conceptual](https://github.com/dsanchezs10/RondaApp/wiki/Modelo-Conceptual)
 
 ----
-# Tabla de Contenidos
+# Historia de usuarios
 
 - [RF01 - Registro de Tendero](#rf01---registro-de-tendero)
 - [RF02 - Creación y Gestión de Grupos](#rf02---creación-y-gestión-de-grupos)
