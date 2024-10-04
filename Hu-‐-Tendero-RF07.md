@@ -1,0 +1,6 @@
+### RF07 - Cálculo del Valor Total
+| **Campo**                | **Descripción**                                                                                                        |
+|--------------------------|------------------------------------------------------------------------------------------------------------------------|
+| **Descripción**          | Como tendero, quiero poder calcular el total del consumo individual y grupal de los pedidos realizados, para facilitar la creación de facturas y asegurarme de que los clientes paguen el monto correspondiente. |
+| **Criterios de Aceptación** | - El sistema calcula automáticamente el total individual de cada cliente dentro de un grupo.<br>- El sistema también calcula el total acumulado de todos los pedidos del grupo.<br>- Los totales calculados pueden ser exportados o mostrados en una vista resumida para facilitar la facturación. |
+| **Sprint Asociado**      | Sprint 4                                                                                                              
