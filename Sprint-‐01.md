@@ -1,0 +1,14 @@
+# Sprint 1: Registro y Gestión Básica del Tendero
+**Objetivo:** Establecer las bases de la aplicación permitiendo a los tenderos registrarse y crear grupos de clientes.
+
+**Duración:** 2 semanas
+
+## Historias de Usuario
+
+| Código | Historia de Usuario                                | Descripción                                                                                                     |
+|--------|----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| RF01   | Registro de Tendero                                | Implementar el sistema de registro con autenticación básica.                                                  |
+| RF02   | Creación y Gestión de Grupos                       | Permitir que el tendero cree y gestione grupos de clientes, y genere un código QR.                             |
+| RC01   | Registro de Cliente                                | Permitir que los clientes se registren en un grupo escaneando un código QR.                                   |
+
+
