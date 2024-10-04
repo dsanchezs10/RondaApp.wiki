@@ -2,9 +2,9 @@
 
 | Tarea | Descripción |
 |-------|-------------|
-| 1     | Implementación de la pantalla de registro del tendero. |
-| 2     | Verificación de correo electrónico para tenderos. |
-| 3     | Pantalla para que el tendero cree un grupo de clientes y gestione los grupos. |
-| 4     | Generación automática de un código QR para cada grupo. |
-| 5     | Pantalla donde los clientes puedan escanear el QR e ingresar su nombre para unirse al grupo. |
-| 6     | Mockups y pruebas de usabilidad del sistema de registro y creación de grupos. |
+| 1     | creacion del serivicion del registro del tendero (fromulario basico : nombre del negocio- direccion)|
+| 2     | verificacion del servicio get y post base de datos del registro del formulario tendero |
+| 3     | creacion del grupo cliente con nombre y codigo asignado |
+| 4     | verficacion del sercion get y post grupo del cliente  |
+| 5     | veriicacion y creacion del cliente con nombre y codigo|
+| 6     |verficacion del codigo de grupo exisita  |
