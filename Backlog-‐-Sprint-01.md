@@ -8,3 +8,4 @@
 | 4     | verficacion del sercion get y post grupo del cliente  |
 | 5     | veriicacion y creacion del cliente con nombre y codigo|
 | 6     |verficacion del codigo de grupo exisita  |
+|     |implementacion de pantalla para el registro del tendero con formulario basico  |
