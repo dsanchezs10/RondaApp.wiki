@@ -18,7 +18,7 @@
 - [RC01 - Registro de Cliente](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF01)
 - [RC02 - Visualización de Productos](#rc02---visualización-de-productos)
 - [RC03 - Realización de Pedidos](#rc03---realización-de-pedidos)
-- [RC04 - Notificaciones sobre el Estado del Pedido](#rc04---notificaciones-sobre-el-estado-del-pedido)
+- [RC04 - Notificaciones sobre el Estado del Pedido](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF04)
 - [RC05 - Historial de Pedidos y Cálculo de Costos](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF05)
 
 ---
