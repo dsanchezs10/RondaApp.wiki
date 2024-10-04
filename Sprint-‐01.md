@@ -1,7 +1,7 @@
 # Sprint 1: Registro y Gestión Básica del Tendero
 **Objetivo:** Establecer las bases de la aplicación permitiendo a los tenderos registrarse y crear grupos de clientes.
 
-**Duración:** 2 semanas
+**Duración:** 3 semanas
 
 ## Historias de Usuario
 
