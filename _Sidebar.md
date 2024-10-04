@@ -26,7 +26,7 @@
 - [RC05 - Historial de Pedidos y Cálculo de Costos](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF05)
 
 ---
-
+#Sprint Planning y Backlog de RondaApp
 ---
 
 1. [Backlog](https://github.com/dsanchezs10/RondaApp/wiki/Backlog)
