@@ -9,7 +9,7 @@
 - [RF01 - Registro de Tendero](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF01)
 - [RF02 - Creación y Gestión de Grupos](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF02)
 - [RF03 - Gestión de Productos](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF03)
-- [RF04 - Realización y Gestión de Pedidos](#rf04---realización-y-gestión-de-pedidos)
+- [RF04 - Realización y Gestión de Pedidos](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF04)
 - [RF05 - Notificaciones en Tiempo Real](#rf05---notificaciones-en-tiempo-real)
 - [RF06 - Historial de Pedidos por Grupo](#rf06---historial-de-pedidos-por-grupo)
 - [RF07 - Cálculo del Valor Total](#rf07---cálculo-del-valor-total)
