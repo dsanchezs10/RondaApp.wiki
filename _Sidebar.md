@@ -27,12 +27,6 @@
 
 ---
 
---
-## Análisis
-
-1. [Requerimientos](https://github.com/dsanchezs10/RondaApp/wiki/Requerimiento)
-
-
 ---
 
 1. [Backlog](https://github.com/dsanchezs10/RondaApp/wiki/Backlog)
