@@ -2,9 +2,7 @@
 
 | ID   | Título                                | Descripcion     | criterio aceptacion                                                                                |
 |------|---------------------------------------|---------|------------------------------------------------------------------------------------------------------|
-| TU01 | Registro de Tendero                   | Como tendero, quiero poder crear una cuenta proporcionando mi información básica (nombre, negocio, correo y contraseña).   | - El tendero puede registrarse y recibir un correo de confirmación.                                                                                         |
-|                                                                          |
-|      |                                                                           
+| TU01 | Registro de Tendero                   | Como tendero, quiero poder crear una cuenta proporcionando mi información básica (nombre, negocio, correo y contraseña).   | - El tendero puede registrarse y recibir un correo de confirmación.                                                                                         |                                                                            |                                                                           
 | TU02 | Creación y Gestión de Grupos          | Como    | tendero                                                                                             |
 |      |                                       | Quiero  | crear y gestionar grupos de clientes                                                                |
 |      |                                       | Para que| pueda invitar a clientes mediante un código QR y organizar pedidos por grupo.                       |
