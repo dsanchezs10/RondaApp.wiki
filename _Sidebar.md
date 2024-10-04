@@ -30,5 +30,5 @@
 ---
 
 1. [Backlog](https://github.com/dsanchezs10/RondaApp/wiki/Backlog)
-2. [Sprint](https://github.com/dsanchezs10/RondaApp/wiki/Sprint-1)
+2. [Sprint-01](https://github.com/dsanchezs10/RondaApp/wiki/Sprint-%E2%80%9001)
 3. [Daily]()
