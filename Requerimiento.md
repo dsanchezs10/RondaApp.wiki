@@ -1,5 +1,5 @@
 ## Funcionalidades para Tenderos
-El tendero es el encargado de gestionar la tienda o cantina, y con la ayuda de RondaApp, puede organizar y controlar los pedidos de los clientes de manera efectiva. Su rol incluye la creación y gestión de grupos de clientes, administración de productos, manejo de pedidos, y recepción de notificaciones sobre el estado de los pedidos.
+El tendero es el encargado de gestionar la tienda BAR, y con la ayuda de RondaApp, puede organizar y controlar los pedidos de los clientes de manera efectiva. Su rol incluye la creación y gestión de grupos de clientes, administración de productos, manejo de pedidos, y recepción de notificaciones sobre el estado de los pedidos.
 
 | Código | Descripción                                                                                                            |
 |--------|------------------------------------------------------------------------------------------------------------------------|
