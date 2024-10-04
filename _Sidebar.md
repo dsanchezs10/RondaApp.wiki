@@ -15,7 +15,7 @@
 - [RF07 - Cálculo del Valor Total](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF07)
 - [RF08 - Control de Rondas](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF08)
 ### Cliente
-- [RC01 - Registro de Cliente](#rc01---registro-de-cliente)
+- [RC01 - Registro de Cliente](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF01)
 - [RC02 - Visualización de Productos](#rc02---visualización-de-productos)
 - [RC03 - Realización de Pedidos](#rc03---realización-de-pedidos)
 - [RC04 - Notificaciones sobre el Estado del Pedido](#rc04---notificaciones-sobre-el-estado-del-pedido)
