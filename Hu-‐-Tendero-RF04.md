@@ -1,4 +1,4 @@
-### RF04 - Realización y Gestión de Pedidos
+### RF04 - Realización de Pedidos
 | **Campo**                | **Descripción**                                                                                                        |
 |--------------------------|------------------------------------------------------------------------------------------------------------------------|
 | **Descripción**          | Como tendero, quiero recibir y gestionar los pedidos de mis clientes, actualizando su estado (solicitado, pendiente, cancelado, entregado) para asegurar que cada cliente reciba su pedido a tiempo. |
