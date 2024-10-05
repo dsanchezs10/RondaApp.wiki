@@ -1,4 +1,4 @@
-### RF02 - Creación y Gestión de Grupos
+### RF02 - Creación grupos
 | **Campo**                | **Descripción**                                                                                                        |
 |--------------------------|------------------------------------------------------------------------------------------------------------------------|
 | **Descripción**          | Como tendero, quiero crear y administrar grupos de clientes, asignándoles un nombre o codigo único  para que los clientes se unan, de modo que pueda gestionar los pedidos de forma organizada. |
