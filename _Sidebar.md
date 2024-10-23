@@ -11,9 +11,9 @@
 # Historia de usuarios
 ### Tendero
 - [RF01 - Registro de Tendero](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF01)
-- [RF02 - Creación y Gestión de Grupos](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF02)
+- [RF02 -  Gestión de Grupos](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF02)
 - [RF03 - Gestión de Productos](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF03)
-- [RF04 - Realización y Gestión de Pedidos](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF04)
+- [RF04 -  Gestión de Pedidos](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF04)
 - [RF05 - Notificaciones en Tiempo Real](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF05)
 - [RF06 - Historial de Pedidos por Grupo](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF06)
 - [RF07 - Cálculo del Valor Total](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF07)
@@ -23,7 +23,7 @@
 - [RC02 - Visualización de Productos](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF02)
 - [RC03 - Realización de Pedidos](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF03)
 - [RC04 - Notificaciones sobre el Estado del Pedido](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF04)
-- [RC05 - Historial de Pedidos y Cálculo de Costos](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF05)
+- [RC05 - Historial de Pedidos ](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF05)
 
 ---
 #Sprint Planning y Backlog de RondaApp
