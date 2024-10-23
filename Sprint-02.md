@@ -8,5 +8,6 @@
 | Código | Historia de Usuario                          | Descripción                                                                                                     |
 |--------|----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
 | [RF03](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF03)  | Gestion producto                                | Implementar el sistema de registro con autenticación básica.                                                  |
-| [RF02](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF02)   | Gestion pedidos                      | Permitir que el tendero cree y gestione grupos de clientes, y ingrese un código .                             |
+| [RF04](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF04)   | Gestion pedidos                      | Permitir que el tendero cree y gestione grupos de clientes, y ingrese un código .                             |
+| [RF04](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF04)   | Gestion pedidos                      | Permitir que el tendero cree y gestione grupos de clientes, y ingrese un código .                             |
 | 
