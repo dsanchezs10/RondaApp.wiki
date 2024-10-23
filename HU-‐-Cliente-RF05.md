@@ -1,4 +1,4 @@
-### RC05 - Historial de Pedidos y Cálculo de Costos
+### RC05 - Historial de Pedidos 
 | **Campo**                | **Descripción**                                                                                                        |
 |--------------------------|------------------------------------------------------------------------------------------------------------------------|
 | **Descripción**          | Como cliente, quiero poder consultar el historial de mis pedidos y ver los precios de cada uno, así como el total acumulado, para llevar un control de mi consumo y saber cuánto debo pagar. |
