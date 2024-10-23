@@ -12,4 +12,4 @@
 
 
 
-FALTA: Finalizar el servicio de registro del tendero y su formulario de interfaz.
+FALTA: Finalizar las interfaces con formulario de cada uno cliente tendero 
