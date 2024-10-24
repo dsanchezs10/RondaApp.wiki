@@ -11,18 +11,18 @@
 
 ### Segundo Daily - Creado por [Diana Sanchez] (25 de septiembre de 2024, 9:00 PM)
 
-**Implementación de la 2° Historia de Usuario: [HU - Tendero RF02](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF02)**
+**Implementación de la 2° Historia de Usuario: [HU -RF02 - Creación grupo](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF02)**
 
-| Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
+ Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
 |-----------------|-----------------------|---------------------|
-| He revisado la historia de usuario RF02 y comprendido los requisitos para la gestión de grupos de clientes. | Estoy implementando la funcionalidad para que el tendero pueda crear un grupo con un código único y asignarle un nombre. | Realizar pruebas para asegurar que los grupos se creen correctamente y que los clientes puedan unirse mediante el código. |
-| He actualizado los criterios de aceptación, asegurando que el cliente pueda ver el nombre del grupo al unirse. | Estoy trabajando en la lógica para permitir que el tendero edite el nombre del grupo y elimine grupos existentes. | Probar la funcionalidad de unión de los clientes al grupo a través del código único. |
+| He revisado la historia de usuario RF02 y comprendido todos los requisitos para la creación de grupos, incluyendo la gestión de productos. | Estoy implementando la funcionalidad para que el tendero pueda crear un grupo con un código único y un nombre. | Realizar pruebas para asegurar que el grupo se crea correctamente y que los clientes pueden unirse usando el código. |
+| He definido los criterios de aceptación, incluyendo la capacidad del tendero para editar y eliminar grupos existentes. | Estoy trabajando en la lógica para agregar la lista de productos al módulo "Productos" del grupo creado, así como permitir al tendero editar y eliminar productos de esta lista. | Probar que el tendero pueda editar y eliminar productos, asegurando que los cambios se reflejen adecuadamente en el grupo. |
 
-### Tercer Daily - Creado por [Diana sanchez] (24 de octubre de 2024, 9:00 PM)
+### Tercer Daily - Creado por [Diana sanchez] (30 de septiembre de 2024, 6:00 PM)
 
-**Implementación de la 3° Historia de Usuario: [HU - Registro de Cliente](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Registro-de-Cliente)**
+**Implementación de la 3° Historia de Usuario: [HU ‐ Cliente RF01](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF01)**
 
-| Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
+ Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
 |-----------------|-----------------------|---------------------|
-| He revisado la historia de usuario relacionada con el registro de clientes y comprendido los requisitos. | Estoy implementando la funcionalidad que permite al cliente unirse a un grupo utilizando un código asignado por el tendero. | Realizar pruebas para asegurar que el proceso de unión al grupo funcione correctamente. |
-| He definido los criterios de aceptación, asegurando que el cliente pueda ingresar su nombre para identificarse. | Estoy trabajando en la lógica para que el cliente pueda ver la lista de integrantes en el módulo "Amigos". | Probar que el cliente pueda visualizar la lista de productos en el módulo "Productos". |
+| He revisado la historia de usuario RC01 y comprendido los requisitos para el registro de clientes. | Estoy implementando la funcionalidad que permite al cliente unirse a un grupo mediante un código proporcionado por el tendero. | Realizar pruebas para asegurar que el cliente pueda unirse correctamente al grupo y que se le pida ingresar un nombre. |
+| He definido los criterios de aceptación, asegurando que el cliente pueda ver la lista de integrantes y productos después de unirse. | Estoy trabajando en la lógica para que el cliente ingrese su nombre y visualice la lista de integrantes en el módulo "Amigos". | Probar que el cliente pueda acceder a la lista de productos en el módulo "Productos". |
