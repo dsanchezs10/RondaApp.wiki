@@ -2,5 +2,5 @@
 | **Campo**                | **Descripción**                                                                                                        |
 |--------------------------|------------------------------------------------------------------------------------------------------------------------|
 | **Descripción**          | Como tendero, quiero crear y administrar grupos de clientes, asignándoles un nombre o codigo único  para que los clientes se unan, de modo que pueda gestionar los pedidos de forma organizada. |
-| **Criterios de Aceptación** | - El tendero puede crear un grupo con un codigo  y asignarle un nombre único.<br>- Se ingresa un código para que los clientes puedan unirse al grupo.<br>- El tendero puede editar el nombre del grupo y eliminar grupos existentes.<br>- Los clientes pueden unirse al grupo atravez del codigo. |
+| **Criterios de Aceptación** | - El tendero puede crear un grupo con un codigo  y asignarle un nombre único.con el fin que el cliente ingresa atravez del codigo y vea el nombre del grupo.<br>- El tendero puede editar el nombre del grupo y eliminar grupos existentes.<br>- Los clientes pueden unirse al grupo atravez del codigo. |
 | **Sprint Asociado**      | Sprint 1   
