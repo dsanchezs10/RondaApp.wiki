@@ -11,7 +11,7 @@
 # Historia de usuarios
 ### Tendero
 - [RF01 - Registro de Tendero](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF01)
-- [RF02 -  Gestión de Grupos](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF02)
+- [RF02 -  Gestión de Grupos](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-RF02-%E2%80%90-Creaci%C3%B3n-de-Grupos)
 - [RF03 - Gestión de Productos](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF03)
 - [RF04 -  Gestión de Pedidos](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF04)
 - [RF05 - Notificaciones en Tiempo Real](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF05)
