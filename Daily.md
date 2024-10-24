@@ -18,7 +18,7 @@
 | He revisado la historia de usuario RF02 y comprendido todos los requisitos para la creación de grupos, incluyendo la gestión de productos. | Estoy implementando la funcionalidad para que el tendero pueda crear un grupo con un código único y un nombre. | Realizar pruebas para asegurar que el grupo se crea correctamente y que los clientes pueden unirse usando el código. |
 | He definido los criterios de aceptación, incluyendo la capacidad del tendero para editar y eliminar grupos existentes. | Estoy trabajando en la lógica para agregar la lista de productos al módulo "Productos" del grupo creado, así como permitir al tendero editar y eliminar productos de esta lista. | Probar que el tendero pueda editar y eliminar productos, asegurando que los cambios se reflejen adecuadamente en el grupo. |
 
-### Tercer Daily - Creado por [Diana sanchez] (30 de septiembre de 2024, 6:00 PM)
+### Tercer Daily - Creado por [Diana sanchez] ( 7 de octubre de 2024, 6:00 PM)
 
 **Implementación de la 3° Historia de Usuario: [HU ‐ Cliente RF01](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF01)**
 
