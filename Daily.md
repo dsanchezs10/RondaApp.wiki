@@ -1,4 +1,4 @@
-*  Primer Daily fecha: 23 septiembre hora:9:00 pm implementacion de 1° hu (https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF01)
+*  Primer Daily fecha: 23 septiembre hora:9:00 pm implementacion de 1° hu [https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF01]
 
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
 |-----------------|-----------------------|---------------------|
