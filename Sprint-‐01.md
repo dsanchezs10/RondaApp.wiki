@@ -11,4 +11,5 @@
 | [RF02](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-RF02-%E2%80%90-Creaci%C3%B3n-de-Grupos)   | Creación  de Grupos                       | Permitir que el tendero cree y gestione grupos de clientes, y ingrese un código .                             |
 | [RC01](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF01)| Registro de Cliente                                | Permitir que los clientes se registren en un grupo con código Asignado.                                   |
 |[Daily](https://github.com/dsanchezs10/RondaApp/wiki/Daily)|
+|[entrega funcional ](https://github.com/dsanchezs10/RondaApp/wiki/Daily)|
 
