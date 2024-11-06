@@ -30,7 +30,8 @@
 ### RF03 - Gestión de Productos
 
 ####  Daily - Creado por [Diana Sanchez] (11 de octubre de 2024, 6:00 PM)
-**Implementación de la Historia de Usuario: RF03 ‐ Gestión de Productos**
+**Implementación de la Historia de Usuario: [RF03 ‐ Gestión de Productos](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF03)**
+
 
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
 |-----------------|-----------------------|----------------------|
@@ -48,14 +49,15 @@
 ### RF04 - Realización de Pedidos
 
 #### - Creado por [Diana Sanchez] (17 de octubre de 2024, 6:00 PM)
-**Implementación de la Historia de Usuario: RF04 ‐ Realización de Pedidos**
+**Implementación de la Historia de Usuario: [RF04 ‐ Realización de Pedidos](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF03)**
+
 
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
 |-----------------|-----------------------|----------------------|
 | Configuré la entidad Pedido y PedidoProducto para manejar la relación entre pedidos y productos. | Implementando la lógica para actualizar el estado de los pedidos a solicitud del tendero. | Probar los cambios de estado y verificar que se reflejan correctamente en la aplicación del cliente. |
 
 ####  Daily - Creado por [Diana Sanchez] (21 de octubre de 2024, 6:00 PM)
-**Implementación de la Historia de Usuario: RF04 ‐ Realización de Pedidos**
+**Implementación de la Historia de Usuario: RF04 ‐ [RF04 ‐ Realización de Pedidos](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF03)**
 
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
 |-----------------|-----------------------|----------------------|
@@ -66,7 +68,7 @@
 ### RC02 - Visualización de Productos
 
 ####  Daily - Creado por [Diana Sanchez] (25 de octubre de 2024, 6:00 PM)
-**Implementación de la Historia de Usuario: RC02 ‐ Visualización de Productos**
+**Implementación de la Historia de Usuario: RC02 ‐  [Visualización de Productos](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF02)**
 
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
 |-----------------|-----------------------|----------------------|
