@@ -3,11 +3,10 @@
 
 **Duración:** 3 semanas
 
-## Historias de Usuario
+### Historias de Usuario
 
-| Código | Historia de Usuario                          | Descripción                                                                                                     |
-|--------|----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| [RF03](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF03)  | Gestion producto                                | Con rol Tendero que permita crear listado producto .                                                  |
-| [RF04](https://github.com/dsanchezs10/RondaApp/wiki/Hu-%E2%80%90-Tendero-RF04)   | Gestion pedidos                      | generar pedidos .                             |
-| [Rc01](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF02)   | visualizacion producto - cliente                      | pueda ver su listado productos .                             |
-| 
+| Código | Historia de Usuario                   | Descripción                                                | Evidencias                                                                                 | Daily                                                                                      |
+|--------|---------------------------------------|------------------------------------------------------------|--------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
+| [RF03](#) | Gestión producto                     | Con rol Tendero que permita crear listado producto.         | ![Evidencia RF03](https://github.com/tu-repositorio/tu-imagen-rf03.png)                   | [Daily RF03](https://github.com/tu-repositorio/wiki/Daily-RF03)                           |
+| [RF04](#) | Gestión pedidos                      | Generar pedidos.                                           | ![Evidencia RF04](https://github.com/tu-repositorio/tu-imagen-rf04.png)                   | [Daily RF04](https://github.com/tu-repositorio/wiki/Daily-RF04)                           |
+| [RC01](#) | Visualización producto - cliente     | Que el cliente pueda ver el listado de productos.           | ![Evidencia RC01](https://github.com/tu-repositorio/tu-imagen-rc01.png)                   | [Daily RC01](https://github.com/tu-repositorio/wiki/Daily-RC01)                           |
