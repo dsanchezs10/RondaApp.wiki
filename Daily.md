@@ -85,14 +85,14 @@
 
 ### RC03 - Realización de Pedidos
 
-#### Primer Daily - Creado por [Diana Sanchez] (17 de noviembre de 2024, 1:30 PM)
+####  Creado por [Diana Sanchez] (17 de noviembre de 2024, 1:30 PM)
 **Implementación de la Historia de Usuario: RC03 ‐ Realización de Pedidos**
 
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
 |-----------------|-----------------------|----------------------|
 | Creé el flujo para que los clientes puedan seleccionar productos y especificar la cantidad deseada para su pedido. | Configurando el cálculo automático del precio total del pedido antes de que el cliente lo confirme. | Probar el cálculo del precio total y asegurar que el cliente vea el monto final antes de enviar el pedido al tendero. |
 
-#### Segundo Daily - Creado por [Diana Sanchez] (18 de noviembre de 2024, 3:30 PM)
+#### Creado por [Diana Sanchez] (18 de noviembre de 2024, 3:30 PM)
 **Implementación de la Historia de Usuario: RC03 ‐ Realización de Pedidos**
 
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
