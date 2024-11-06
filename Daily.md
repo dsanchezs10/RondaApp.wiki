@@ -29,14 +29,14 @@
 
 ### RF03 - Gestión de Productos
 
-#### Primer Daily - Creado por [Diana Sanchez] (9 de noviembre de 2024, 2:00 PM)
+####  Daily - Creado por [Diana Sanchez] (11 de octubre de 2024, 6:00 PM)
 **Implementación de la Historia de Usuario: RF03 ‐ Gestión de Productos**
 
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
 |-----------------|-----------------------|----------------------|
 | Creé la entidad Producto con atributos necesarios como nombre, descripción, cantidad y precio. | Implementando los endpoints para agregar, editar y eliminar productos. | Probar la creación y modificación de productos para asegurar que los datos se actualizan correctamente en la base de datos. |
 
-#### Segundo Daily - Creado por [Diana Sanchez] (10 de noviembre de 2024, 5:00 PM)
+####  Daily - Creado por [Diana Sanchez] (13 de octubre de 2024, 6:00 PM)
 **Implementación de la Historia de Usuario: RF03 ‐ Gestión de Productos**
 
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
@@ -47,14 +47,14 @@
 
 ### RF04 - Realización de Pedidos
 
-#### Primer Daily - Creado por [Diana Sanchez] (11 de noviembre de 2024, 11:00 AM)
+#### - Creado por [Diana Sanchez] (17 de octubre de 2024, 6:00 PM)
 **Implementación de la Historia de Usuario: RF04 ‐ Realización de Pedidos**
 
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
 |-----------------|-----------------------|----------------------|
 | Configuré la entidad Pedido y PedidoProducto para manejar la relación entre pedidos y productos. | Implementando la lógica para actualizar el estado de los pedidos a solicitud del tendero. | Probar los cambios de estado y verificar que se reflejan correctamente en la aplicación del cliente. |
 
-#### Segundo Daily - Creado por [Diana Sanchez] (12 de noviembre de 2024, 3:00 PM)
+####  Daily - Creado por [Diana Sanchez] (21 de octubre de 2024, 6:00 PM)
 **Implementación de la Historia de Usuario: RF04 ‐ Realización de Pedidos**
 
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
@@ -65,14 +65,14 @@
 
 ### RC02 - Visualización de Productos
 
-#### Primer Daily - Creado por [Diana Sanchez] (15 de noviembre de 2024, 2:30 PM)
+####  Daily - Creado por [Diana Sanchez] (25 de octubre de 2024, 6:00 PM)
 **Implementación de la Historia de Usuario: RC02 ‐ Visualización de Productos**
 
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
 |-----------------|-----------------------|----------------------|
 | Implementé el endpoint para mostrar la lista de productos disponibles para los clientes. | Configurando la vista de productos para que los clientes puedan ver detalles como nombre, descripción y precio. | Probar la vista de productos y asegurar que la información esté actualizada según la disponibilidad del inventario. |
 
-#### Segundo Daily - Creado por [Diana Sanchez] (16 de noviembre de 2024, 4:30 PM)
+####  Daily - Creado por [Diana Sanchez] (27 de octubre de 2024, 6:00 PM)
 **Implementación de la Historia de Usuario: RC02 ‐ Visualización de Productos**
 
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
