@@ -33,4 +33,4 @@
 2. [Sprint-01](https://github.com/dsanchezs10/RondaApp/wiki/Sprint-%E2%80%9001)
 3. [Daily](https://github.com/dsanchezs10/RondaApp/wiki/Daily)
 4. [Sprint-02](https://github.com/dsanchezs10/RondaApp/wiki/Sprint-02)
-5. [Sprint-03](https://github.com/dsanchezs10/RondaApp/wiki/Sprint-02)
+5. [Sprint-03](https://github.com/dsanchezs10/RondaApp/wiki/Sprint-03)
