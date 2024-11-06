@@ -26,3 +26,73 @@
 |-----------------|-----------------------|---------------------|
 | He revisado la historia de usuario RC01 y comprendido los requisitos para el registro de clientes. | Estoy implementando la funcionalidad que permite al cliente unirse a un grupo mediante un código proporcionado por el tendero. | Realizar pruebas para asegurar que el cliente pueda unirse correctamente al grupo y que se le pida ingresar un nombre. |
 | He definido los criterios de aceptación, asegurando que el cliente pueda ver la lista de integrantes y productos después de unirse. | Estoy trabajando en la lógica para que el cliente ingrese su nombre y visualice la lista de integrantes en el módulo "Amigos". | Probar que el cliente pueda acceder a la lista de productos en el módulo "Productos". |
+
+### RF03 - Gestión de Productos
+
+#### Primer Daily - Creado por [Diana Sanchez] (9 de noviembre de 2024, 2:00 PM)
+**Implementación de la Historia de Usuario: RF03 ‐ Gestión de Productos**
+
+| Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
+|-----------------|-----------------------|----------------------|
+| Creé la entidad Producto con atributos necesarios como nombre, descripción, cantidad y precio. | Implementando los endpoints para agregar, editar y eliminar productos. | Probar la creación y modificación de productos para asegurar que los datos se actualizan correctamente en la base de datos. |
+
+#### Segundo Daily - Creado por [Diana Sanchez] (10 de noviembre de 2024, 5:00 PM)
+**Implementación de la Historia de Usuario: RF03 ‐ Gestión de Productos**
+
+| Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
+|-----------------|-----------------------|----------------------|
+| Configuré el controlador y el servicio para aplicar filtros de búsqueda de productos por nombre, precio y categoría. | Probando los filtros de búsqueda y realizando ajustes en la lógica de consulta según los resultados obtenidos. | Completar pruebas y documentar la funcionalidad de búsqueda para asegurar su precisión y rapidez. |
+
+---
+
+### RF04 - Realización de Pedidos
+
+#### Primer Daily - Creado por [Diana Sanchez] (11 de noviembre de 2024, 11:00 AM)
+**Implementación de la Historia de Usuario: RF04 ‐ Realización de Pedidos**
+
+| Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
+|-----------------|-----------------------|----------------------|
+| Configuré la entidad Pedido y PedidoProducto para manejar la relación entre pedidos y productos. | Implementando la lógica para actualizar el estado de los pedidos a solicitud del tendero. | Probar los cambios de estado y verificar que se reflejan correctamente en la aplicación del cliente. |
+
+#### Segundo Daily - Creado por [Diana Sanchez] (12 de noviembre de 2024, 3:00 PM)
+**Implementación de la Historia de Usuario: RF04 ‐ Realización de Pedidos**
+
+| Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
+|-----------------|-----------------------|----------------------|
+| Terminé la lógica de actualización de estado y añadí los estados permitidos: solicitado, pendiente, cancelado, entregado. | Probando el flujo completo de realización de pedidos desde la creación hasta la entrega. | Realizar pruebas de integración para asegurar que los cambios de estado se actualizan en tiempo real. |
+
+---
+
+### RC02 - Visualización de Productos
+
+#### Primer Daily - Creado por [Diana Sanchez] (15 de noviembre de 2024, 2:30 PM)
+**Implementación de la Historia de Usuario: RC02 ‐ Visualización de Productos**
+
+| Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
+|-----------------|-----------------------|----------------------|
+| Implementé el endpoint para mostrar la lista de productos disponibles para los clientes. | Configurando la vista de productos para que los clientes puedan ver detalles como nombre, descripción y precio. | Probar la vista de productos y asegurar que la información esté actualizada según la disponibilidad del inventario. |
+
+#### Segundo Daily - Creado por [Diana Sanchez] (16 de noviembre de 2024, 4:30 PM)
+**Implementación de la Historia de Usuario: RC02 ‐ Visualización de Productos**
+
+| Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
+|-----------------|-----------------------|----------------------|
+| Terminé la vista de productos para clientes, mostrando los detalles y disponibilidad. | Probando que los productos se muestren correctamente y que se refleje cualquier cambio en la disponibilidad. | Ajustar la lógica de actualización de productos en caso de cambios de cantidad o precio y documentar la funcionalidad. |
+
+---
+
+### RC03 - Realización de Pedidos
+
+#### Primer Daily - Creado por [Diana Sanchez] (17 de noviembre de 2024, 1:30 PM)
+**Implementación de la Historia de Usuario: RC03 ‐ Realización de Pedidos**
+
+| Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
+|-----------------|-----------------------|----------------------|
+| Creé el flujo para que los clientes puedan seleccionar productos y especificar la cantidad deseada para su pedido. | Configurando el cálculo automático del precio total del pedido antes de que el cliente lo confirme. | Probar el cálculo del precio total y asegurar que el cliente vea el monto final antes de enviar el pedido al tendero. |
+
+#### Segundo Daily - Creado por [Diana Sanchez] (18 de noviembre de 2024, 3:30 PM)
+**Implementación de la Historia de Usuario: RC03 ‐ Realización de Pedidos**
+
+| Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
+|-----------------|-----------------------|----------------------|
+| Terminé la funcionalidad de envío de pedidos, permitiendo al cliente confirmar y enviar el pedido al tendero. | Probando la funcionalidad completa de realización de pedidos para verificar que el tendero reciba la información correcta. | Realizar ajustes y optimizar el proceso de envío de pedidos si se detectan errores durante la prueba de la funcionalidad. |
