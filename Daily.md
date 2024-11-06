@@ -79,7 +79,7 @@
 
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
 |-----------------|-----------------------|----------------------|
-| Terminé la vista de productos para clientes, mostrando los detalles y disponibilidad. | Probando que los productos se muestren correctamente y que se refleje cualquier cambio en la disponibilidad. | Ajustar la lógica de actualización de productos en caso de cambios de cantidad o precio y documentar la funcionalidad. |
+| Terminé la vista de productos para clientes, mostrando los detalles y disponibilidad. | Probando que los productos se muestren correctamente y que se refleje cualquier cambio en la disponibilidad. | Ajustar la lógica de actualización de productos en caso de cambios de cantidad o precio. |
 
 ---
 
