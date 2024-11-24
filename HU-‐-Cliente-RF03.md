@@ -1,6 +1,8 @@
-### RC03 - Realización de Pedidos
-| **Campo**                | **Descripción**                                                                                                        |
-|--------------------------|------------------------------------------------------------------------------------------------------------------------|
+### HU - Cliente RC03 - Realización de Pedidos
+
+| **Campo**               | **Descripción**                                                                                                                                             |
+|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Descripción**          | Como cliente, quiero poder seleccionar productos del menú, especificar la cantidad y enviar mi pedido al tendero, para realizar mis pedidos de manera rápida y fácil. |
-| **Criterios de Aceptación** | - El cliente puede seleccionar productos del menú y especificar la cantidad deseada.<br>- El sistema calcula automáticamente el precio total del pedido.<br>- El cliente puede enviar el pedido al tendero con un solo clic, y recibir confirmación de que el pedido fue enviado. |
-| **Sprint Asociado**      | Sprint 2    
+| **Criterios de Aceptación** | - El cliente puede seleccionar productos del menú disponible para su grupo.<br>- El cliente especifica la **cantidad** deseada de cada producto.<br>- El sistema calcula automáticamente el **precio total** del pedido, considerando los precios de los productos seleccionados y las cantidades indicadas.<br>- El cliente puede enviar el pedido al tendero con un solo clic, y el sistema debe mostrar una **confirmación** de que el pedido fue enviado correctamente.<br>- El sistema debe notificar al tendero que un nuevo pedido ha sido recibido.<br>- El cliente puede revisar el estado del pedido, que estará inicialmente marcado como **"Solicitado"** hasta que el tendero lo procese. |
+| **Sprint Asociado**      | Sprint 2                                                                                                                                                   |
+--------
