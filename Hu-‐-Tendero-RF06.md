@@ -1,6 +1,7 @@
-### RF06 - Historial de Pedidos por Grupo
-| **Campo**                | **Descripción**                                                                                                        |
-|--------------------------|------------------------------------------------------------------------------------------------------------------------|
-| **Descripción**          | Como tendero, quiero poder consultar el historial de pedidos realizados por cada grupo de clientes, incluyendo detalles como productos solicitados, precios y estado del pedido, para calcular el monto total que debe pagar cada cliente. |
-| **Criterios de Aceptación** | - El tendero puede consultar el historial de todos los pedidos realizados por un grupo.<br>- El historial muestra detalles como los productos solicitados, sus precios y el estado de cada pedido.<br>- El sistema calcula automáticamente el monto total que debe pagar cada cliente y el total acumulado del grupo. |
-| **Sprint Asociado**      | Sprint 3
+### HU - Tendero RF07 - Historial del Grupo
+
+| **Campo**               | **Descripción**                                                                                                                                             |
+|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Descripción**          | Como tendero, quiero poder ver el historial de pedidos realizados en cada grupo, con el total de consumo individual de cada cliente y el total acumulado del grupo, para asegurar una gestión clara y transparente de los pedidos y pagos. |
+| **Criterios de Aceptación** | - El sistema debe mostrar un **historial de pedidos** asociado a cada grupo, incluyendo:<br> 1. **Totales individuales:** El monto total que cada cliente ha acumulado en pedidos.<br> 2. **Total del grupo:** La suma acumulada de todos los pedidos realizados por los integrantes del grupo.<br>- Los datos del historial deben actualizarse automáticamente en tiempo real al registrarse o modificarse un pedido.<br>- Los totales individuales y grupales deben estar claramente diferenciados en la vista para facilitar el control. |
+| **Sprint Asociado**      | Sprint 3 
