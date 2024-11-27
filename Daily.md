@@ -98,3 +98,22 @@
 | Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer |
 |-----------------|-----------------------|----------------------|
 | Terminé la funcionalidad de envío de pedidos, permitiendo al cliente confirmar y enviar el pedido al tendero. | Probando la funcionalidad completa de realización de pedidos para verificar que el tendero reciba la información correcta. | Realizar ajustes y optimizar el proceso de envío de pedidos si se detectan errores durante la prueba de la funcionalidad. |
+
+
+# RC03 - Configuración de la Base de Datos en Render PostgreSQL con DBeaver
+
+**Daily - Creado por [Diana Sanchez] (15 noviembre 2024)**    
+Implementación de la Historia de Usuario: **RC03 - Configuración de Base de Datos**
+
+| **Lo que he hecho** | **Lo que estoy haciendo** | **Lo que planeo hacer** |
+|----------------------|---------------------------|--------------------------|
+| Configuré la conexión en Render PostgreSQL creando la base de datos y el usuario necesarios. | Estableciendo la conexión en DBeaver para realizar pruebas iniciales de conexión de las tablas. | validacion de  tablas iniciales con su respectiva estructura en SQL según las entidades definidas en el proyecto. |
+
+---
+
+**Daily - Creado por [Diana Sanchez] (15 noviembre 2024)**  
+
+| **Lo que he hecho** | **Lo que estoy haciendo** | **Lo que planeo hacer** |
+|----------------------|---------------------------|--------------------------|
+| Configuré exitosamente la conexión entre DBeaver y Render PostgreSQL y verifiqué que las tablas iniciales están creadas. | Realizando pruebas de inserción y consultas básicas para validar el correcto funcionamiento de la base de datos. | Optimizar las configuraciones de rendimiento, como índices, claves foráneas y restricciones para mantener la integridad de los datos. |
+
