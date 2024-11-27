@@ -5,3 +5,5 @@ Detalles del Proyecto:
 Cliente: Representa el navegador web desde donde los usuarios interactúan con el sistema.
 Servidor Web: Implementa la lógica del negocio utilizando Spring Boot, maneja las solicitudes y se comunica con la base de datos.
 Base de Datos: Gestiona la persistencia de la información, alojada en PostgreSQL.
+
+[Diagrama Despliegue](https://github.com/dsanchezs10/RondaApp/issues/8)
