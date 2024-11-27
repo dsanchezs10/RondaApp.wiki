@@ -34,3 +34,9 @@
 3. [Daily](https://github.com/dsanchezs10/RondaApp/wiki/Daily)
 4. [Sprint-02](https://github.com/dsanchezs10/RondaApp/wiki/Sprint-02)
 5. [Sprint-03](https://github.com/dsanchezs10/RondaApp/wiki/Sprint-03)
+-----
+#Diagramas 
+------
+[Diagrama de componente](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF01)
+[Diagrama de clase](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF01)
+[Diagrama de despliegue](https://github.com/dsanchezs10/RondaApp/wiki/HU-%E2%80%90-Cliente-RF01)
