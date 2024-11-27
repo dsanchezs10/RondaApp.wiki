@@ -8,3 +8,4 @@ Este diagrama muestra cómo los componentes principales del sistema interactúan
 
 
 ![Diagrama componente](https://github.com/dsanchezs10/RondaApp/issues/6)
+![Diagrama Componentes](https://github.com/dsanchezs10/RondaApp/issues/6)
