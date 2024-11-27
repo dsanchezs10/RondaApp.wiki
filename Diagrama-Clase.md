@@ -12,4 +12,5 @@ Relaciones:
 Un Tendero puede tener múltiples Grupos.
 Cada Grupo contiene varios Productos y está asociado con Clientes.
 Los Pedidos están vinculados a un Cliente y contienen un Producto.
+
 [Diagrma clase](https://github.com/dsanchezs10/RondaApp/issues/7)
